@@ -1,0 +1,3904 @@
+[
+  {
+    "id": "collection-fae673e2-community",
+    "title": "Ahora en Nuvio",
+    "folders": [
+      {
+        "id": "folder-831fbd54",
+        "title": "Estreno",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.201247"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.170874"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86829"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.58886"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/title/estreno.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/cover/estrenos.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.201247"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.170874"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86829"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.58886"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/hero/estreno.webp"
+      },
+      {
+        "id": "folder-3c82a7c2",
+        "title": "Tendencia",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "Day",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "tmdb.trending_movie"
+          },
+          {
+            "type": "series",
+            "genre": "Day",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "tmdb.trending_series"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.88468"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.16086"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/title/tendencia.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/cover/tendencia.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "Day",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.trending_movie"
+          },
+          {
+            "type": "series",
+            "genre": "Day",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.trending_series"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.88468"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.16086"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/hero/tendencia.webp"
+      },
+      {
+        "id": "folder-db247118",
+        "title": "Recomendados",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.6506"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.83109"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.31380"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.99273"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/title/recomendaciones.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/cover/recomendaciones.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.6506"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.83109"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.31380"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.99273"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/hero/recomendaciones.webp"
+      },
+      {
+        "id": "folder-d6ff21a4",
+        "title": "Ranking",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.1628"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.201111"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.201113"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.125105"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/title/ranking.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/cover/ranking.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.1628"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.201111"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.201113"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.125105"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/hero/ranking.webp"
+      },
+      {
+        "id": "folder-b51b3ca9",
+        "title": "Popular",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "tmdb.top_movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.121922"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "tmdb.top_series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.6928"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.133223"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/title/popular.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/cover/populares.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.top_movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.121922"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.top_series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.6928"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.133223"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/AhoraNuvio/hero/popular.webp"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "community": {
+      "id": "nuvio-colecci-n-espa-ol-v2",
+      "version": 1,
+      "installMode": "copy",
+      "installedAt": 1783187050208,
+      "packCollectionId": "collection-fae673e2",
+      "originalCollectionId": "collection-fae673e2"
+    },
+    "showAllTab": false,
+    "backdropImageUrl": "https://i.postimg.cc/kM8xPtyq/Perfil-Terceario.png",
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-91e309bf-community-community-community",
+    "title": "Plataformas de Streaming",
+    "folders": [
+      {
+        "id": "folder-0516a7de",
+        "title": "Netflix",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.netflix.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86752"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.netflix.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86751"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/netflix-logo.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/netflix.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.netflix.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86752"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.netflix.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86751"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/netflix.webp"
+      },
+      {
+        "id": "folder-e813e067",
+        "title": "Prime Video",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.amazon-prime.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86755"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.amazon-prime.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86753"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/prime-logo.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/prime.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.amazon-prime.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86755"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.amazon-prime.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86753"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/prime.webp"
+      },
+      {
+        "id": "folder-b26b5ce8",
+        "title": "HBO Max",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.hbo-max.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.89647"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.hbo-max.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.89649"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/hbo-logo.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/hbo.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.hbo-max.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.89647"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.hbo-max.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.89649"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/hbo.webp"
+      },
+      {
+        "id": "folder-dbbb084a",
+        "title": "Apple TV",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.apple-tv.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86757"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.apple-tv.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86756"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/apple-Tv-logo.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/apple.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.apple-tv.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86757"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.apple-tv.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86756"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/appletv.webp"
+      },
+      {
+        "id": "folder-00fb2e4e",
+        "title": "Disney Plus",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.disney.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86759"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.6114"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.disney.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86758"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.15771"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/disney-logo.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/disney.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.disney.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86759"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.6114"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.disney.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86758"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.15771"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/disney.webp"
+      },
+      {
+        "id": "folder-f1637f34",
+        "title": "Paramount+",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.paramount.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86762"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.paramount.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.86761"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/paramount-logo.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/paramount.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.paramount.pe.movie"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86762"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.paramount.pe.series"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.86761"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/paramount.webp"
+      },
+      {
+        "id": "folder-c5ff6f91",
+        "title": "Crunchyroll",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.177573"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.177575"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.177576"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.177578"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/Crunchyroll-logo.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/crunchyroll.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.177573"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.177575"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.177576"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.177578"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/crunchyroll.webp"
+      },
+      {
+        "id": "folder-9a508b89",
+        "title": "Peacock",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.130373"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.59915"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.181963"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.59914"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/peacock.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/Peacock.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.130373"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.59915"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.181963"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.59914"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/Peacock.webp"
+      },
+      {
+        "id": "folder-088c3a6a",
+        "title": "Shudder",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.193363"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.168991"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.73464"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.46733"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/Shudder.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/shudder.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.193363"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.168991"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.73464"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.46733"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/shudder.webp"
+      },
+      {
+        "id": "folder-74ace452",
+        "title": "Rakuten VIKI",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.175110"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "flixpatrol.viki-tv.us.all"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.175114"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/viki.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/viki.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.175110"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "flixpatrol.viki-tv.us.all"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.175114"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/viki.webp"
+      },
+      {
+        "id": "folder-64181c59",
+        "title": "ViX",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.52948"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.122434"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.52949"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.122433"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/title/vix.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/cover/vix.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.52948"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.122434"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.52949"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.122433"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Streaming/hero/vix.webp"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "community": {
+      "id": "colecci-n-en-espa-ol-completa-creada-por-donpuercotroll",
+      "version": 1,
+      "installMode": "copy",
+      "installedAt": 1788638903788,
+      "packCollectionId": "collection-91e309bf-community-community",
+      "originalCollectionId": "collection-91e309bf-community-community"
+    },
+    "showAllTab": false,
+    "backdropImageUrl": "https://i.postimg.cc/kM8xPtyq/Perfil-Terceario.png",
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-cf795284-community-community-community",
+    "title": "Géneros",
+    "folders": [
+      {
+        "id": "folder-ea236dfb",
+        "title": "Acción",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2407"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128037"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91211"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128029"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/accion.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/accion.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2407"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128037"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91211"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128029"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/accion.webp"
+      },
+      {
+        "id": "folder-eb65e806",
+        "title": "Drama",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2408"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128043"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55352"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128044"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/drama.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/drama.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2408"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128043"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55352"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128044"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/drama.webp"
+      },
+      {
+        "id": "folder-f20ecfce",
+        "title": "Comedia",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2195"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128040"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128041"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.107118"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.101648"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/comedia.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/comedia.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2195"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128040"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128041"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.107118"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.101648"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/comedia.webp"
+      },
+      {
+        "id": "folder-f593859d",
+        "title": "Suspenso",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.99441"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.72524"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.101636"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/suspenso.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/suspenso.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.99441"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.72524"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.101636"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/suspenso.webp"
+      },
+      {
+        "id": "folder-27daa96d",
+        "title": "Terror",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55542"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128045"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.1983"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128046"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/terror.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/terror.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55542"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128045"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.1983"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128046"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/terror.webp"
+      },
+      {
+        "id": "folder-0de37c42",
+        "title": "Fantasía",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.9285"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55706"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.44060"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128048"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/fantasia.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/fantasia.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.9285"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55706"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.44060"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128048"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/fantasia.webp"
+      },
+      {
+        "id": "folder-7b07b4c0",
+        "title": "Romance",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.6339"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128261"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128262"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128264"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128265"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/romance.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/romance.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.6339"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128261"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128262"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128264"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128265"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/romance.webp"
+      },
+      {
+        "id": "folder-abda4cc0",
+        "title": "Animación",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.71758"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128039"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.103383"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2473"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.84402"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/animacion.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/animacion.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.71758"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128039"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.103383"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2473"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.84402"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/animacion.webp"
+      },
+      {
+        "id": "folder-84df6ac2",
+        "title": "Conciertos & Biopic",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.6551"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.123226"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3188"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.6123"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/musical.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/musica.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.6551"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.123226"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3188"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.6123"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/musica.webp"
+      },
+      {
+        "id": "folder-eba616bd",
+        "title": "Documentales",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128027"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.78210"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.128028"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.100477"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.pycon.history-documentaries"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.157933"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/documental.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/documental.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128027"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.78210"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.128028"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.100477"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.pycon.history-documentaries"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.157933"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/documental.webp"
+      },
+      {
+        "id": "folder-4e08c588",
+        "title": "Oeste",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.13029"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.36743"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.67777"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.50268"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/oeste.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/oeste.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.13029"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.36743"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.67777"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.50268"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/oeste.webp"
+      },
+      {
+        "id": "folder-d9628957",
+        "title": "Mafia",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.125049"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.163377"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.123193"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/mafia.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/mafia.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.125049"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.163377"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.123193"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/mafia.webp"
+      },
+      {
+        "id": "folder-cfeba781",
+        "title": "Hindú",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.5771"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.76001"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.71876"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.89471"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/title/hindu.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/cover/hindu.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.5771"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.76001"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.71876"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.89471"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Generos/hero/hindu.webp"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "community": {
+      "id": "colecci-n-en-espa-ol-completa-creada-por-donpuercotroll",
+      "version": 1,
+      "installMode": "copy",
+      "installedAt": 1788638903788,
+      "packCollectionId": "collection-cf795284-community-community",
+      "originalCollectionId": "collection-cf795284-community-community"
+    },
+    "showAllTab": false,
+    "backdropImageUrl": "https://i.postimg.cc/kM8xPtyq/Perfil-Terceario.png",
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-001567c5-community-community",
+    "title": "Países",
+    "folders": [
+      {
+        "id": "folder-2ac7feba",
+        "title": "Argentina",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.108245"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.64335"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/title/argentina.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/cover/argentina.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.108245"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.64335"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/hero/argentina.webp"
+      },
+      {
+        "id": "folder-9fe96b87",
+        "title": "Mexico",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.107460"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.64638"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/title/mexico.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/cover/mexico.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.107460"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.64638"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/hero/mexico.webp"
+      },
+      {
+        "id": "folder-ff6bb2dc",
+        "title": "Chile",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.192500"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/title/chile.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/cover/chile.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.192500"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/hero/chile.webp"
+      },
+      {
+        "id": "folder-bdf13274",
+        "title": "Brasil",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.64633"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.166410"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.175029"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/title/brasil.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/cover/brasil.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.64633"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.166410"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.175029"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/hero/brasil.webp"
+      },
+      {
+        "id": "folder-a5cd6fa6",
+        "title": "España",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.110403"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.162083"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/title/espa%C3%B1a.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/cover/espa%C3%B1a.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.110403"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.162083"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/hero/espa%C3%B1a.webp"
+      },
+      {
+        "id": "folder-d2f44924",
+        "title": "Perú",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "tmdb.discover.movie.cat_lago_de_per.msxxgraw"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "tmdb.discover.movie.cat_lago_de_per_copy.msxxh6g6"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/title/peru.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/cover/peru.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.cat_lago_de_per.msxxgraw"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.cat_lago_de_per_copy.msxxh6g6"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Pais/hero/peru.webp"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "community": {
+      "id": "colecci-n-en-espa-ol-completa-creada-por-donpuercotroll",
+      "version": 1,
+      "installMode": "copy",
+      "installedAt": 1788638903788,
+      "packCollectionId": "collection-001567c5-community",
+      "originalCollectionId": "collection-001567c5-community"
+    },
+    "showAllTab": false,
+    "backdropImageUrl": "https://i.postimg.cc/kM8xPtyq/Perfil-Terceario.png",
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-63767c49-community-community-community",
+    "title": "Saga de películas",
+    "folders": [
+      {
+        "id": "folder-707e89f7",
+        "title": "Los Juegos del Hambre",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.46500"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/juegos-hambre.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/juegos-hambre.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.46500"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/juegos-hambre.webp"
+      },
+      {
+        "id": "folder-7db1bcda",
+        "title": "Avatar",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.102983"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/avatar.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/avatar.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.102983"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/avatar.webp"
+      },
+      {
+        "id": "folder-2d98b45a",
+        "title": "Destino Final",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.159948"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/destino-final.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/destino-final.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.159948"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/destino-final.webp"
+      },
+      {
+        "id": "folder-55bf0901",
+        "title": "Shrek",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.110743"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/shrek.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/shrek.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.110743"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/shrek.webp"
+      },
+      {
+        "id": "folder-dcff5a6d",
+        "title": "Scary Movie",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.59647"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/scary-movie.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/scary-movie.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.59647"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/scary-movie.webp"
+      },
+      {
+        "id": "folder-aac597f1",
+        "title": "Jurassic Park",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.102982"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/jurassic-park.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/jurassic-park.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.102982"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/jurassic-park.webp"
+      },
+      {
+        "id": "folder-e4f94324",
+        "title": "Harry Potter",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.102972"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/harry%20potter.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/harry-potter.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.102972"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/harry%20potter.webp"
+      },
+      {
+        "id": "folder-7baa5d0e",
+        "title": "El Planeta de los Simios",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.59787"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.59786"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/planeta-simios.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/planeta-simios.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.59787"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.59786"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/planeta-simios.webp"
+      },
+      {
+        "id": "folder-45efb9ea",
+        "title": "EL Conjuro",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.101843"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/conjuro.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/el-conjuro.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.101843"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/conjuro.webp"
+      },
+      {
+        "id": "folder-ed669df1",
+        "title": "Dragon Ball",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.141213"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/dragon-ball.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/dragon-ball.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.141213"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/dragon-ball.webp"
+      },
+      {
+        "id": "folder-defd128a",
+        "title": "John Wick",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.105761"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/john-wick.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/john-wick.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.105761"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/john%20wick.webp"
+      },
+      {
+        "id": "folder-435ff355",
+        "title": "El Hombre Araña",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.162932"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/spiderman.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/spiderman.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.162932"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/spiderman.webp"
+      },
+      {
+        "id": "folder-ef3e668e",
+        "title": "Saw",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.11227"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/saw.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/saw.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.11227"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/saw.webp"
+      },
+      {
+        "id": "folder-622a9fb1",
+        "title": "Transformers",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.8682"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/transformers.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/transformers.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.8682"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/transformers.webp"
+      },
+      {
+        "id": "folder-e08e9ca8",
+        "title": "Toy Story",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.59781"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/toy-story.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/toy-story.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.59781"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/toy-story.webp"
+      },
+      {
+        "id": "folder-942fcb11",
+        "title": "Los Vengadores",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.150268"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/vengadores.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/vengadores.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.150268"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/vengadores.webp"
+      },
+      {
+        "id": "folder-8bb6089b",
+        "title": "El Señor de los Anillos",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.139600"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/title/SeniorAnillos.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/cover/SeniorAnillos.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.139600"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/SagaPeliculas/hero/SeniorAnillos.webp"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "community": {
+      "id": "colecci-n-en-espa-ol-completa-creada-por-donpuercotroll",
+      "version": 1,
+      "installMode": "copy",
+      "installedAt": 1788638903788,
+      "packCollectionId": "collection-63767c49-community-community",
+      "originalCollectionId": "collection-63767c49-community-community"
+    },
+    "showAllTab": false,
+    "backdropImageUrl": "https://i.postimg.cc/kM8xPtyq/Perfil-Terceario.png",
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-a1be2ea4-community",
+    "title": "Décadas",
+    "folders": [
+      {
+        "id": "folder-f8f55eea",
+        "title": "1960",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.12251"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.144321"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.25246"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.150211"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/title/60s.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/cover/60s.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.12251"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.144321"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.25246"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.150211"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/hero/60s.webp"
+      },
+      {
+        "id": "folder-f85b10f2",
+        "title": "1970",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.127962"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.12250"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55700"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.106770"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/title/70s.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/cover/70s.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.127962"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.12250"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55700"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.106770"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/hero/70s.webp"
+      },
+      {
+        "id": "folder-01237556",
+        "title": "1980",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91301"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3925"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.46672"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.107753"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55699"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/title/80s.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/cover/80s.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91301"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3925"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.46672"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.107753"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55699"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/hero/80s.webp"
+      },
+      {
+        "id": "folder-c1e367ea",
+        "title": "1990",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91300"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.3924"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.50650"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55698"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.89657"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/title/90s.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/cover/90s.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91300"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.3924"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.50650"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55698"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.89657"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/hero/90s.webp"
+      },
+      {
+        "id": "folder-6ea1b2f6",
+        "title": "2000",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91302"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.66065"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.135254"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/title/00s.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/cover/00s.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91302"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.66065"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.135254"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/hero/00s.webp"
+      },
+      {
+        "id": "folder-008ec5ba",
+        "title": "2010",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91303"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.12247"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.66070"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55696"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/title/10s.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/cover/10s.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91303"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.12247"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.66070"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55696"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/hero/10s.webp"
+      },
+      {
+        "id": "folder-32609951",
+        "title": "2020",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.91304"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.12253"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.55695"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.25182"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/title/20s.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/cover/20s.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.91304"
+          },
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.12253"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.55695"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.25182"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/Decadas/hero/20s.webp"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "community": {
+      "id": "colecci-n-en-espa-ol-completa-creada-por-donpuercotroll",
+      "version": 1,
+      "installMode": "copy",
+      "installedAt": 1788638903788,
+      "packCollectionId": "collection-a1be2ea4",
+      "originalCollectionId": "collection-a1be2ea4"
+    },
+    "showAllTab": false,
+    "backdropImageUrl": "https://i.postimg.cc/kM8xPtyq/Perfil-Terceario.png",
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-cd89d8da-community",
+    "title": "Complementos",
+    "folders": [
+      {
+        "id": "folder-f26e0761",
+        "title": "Primer Latino",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "SQUARE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/title/primer-latino.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/cover/primerlatino.webp",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/hero/primerlatino.webp"
+      },
+      {
+        "id": "folder-914b7d84",
+        "title": "NuveHub",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "SQUARE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/title/nuvehub.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/cover/NuveHub.webp",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/hero/NuveHub.webp"
+      },
+      {
+        "id": "folder-e27af6aa",
+        "title": "LeLibrary",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "SQUARE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/title/Lelibrary.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/cover/lelibrary.webp",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/hero/Lelibrary.webp"
+      },
+      {
+        "id": "folder-18c8ea6b",
+        "title": "Latinobrid",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "SQUARE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/title/Latinobrid.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/cover/Latinobrid.webp",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/hero/Latinobrid.webp"
+      },
+      {
+        "id": "folder-9a21ddcc",
+        "title": "Nuvio Sports",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "SQUARE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/title/deportes.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/cover/deportes.webp",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/hero/sports.webp"
+      },
+      {
+        "id": "folder-6c7eaefa",
+        "title": "Debrid Media Manager",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "SQUARE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/title/dmm.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/cover/dmm.webp",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/hero/dmm.webp"
+      },
+      {
+        "id": "folder-90bc06ae",
+        "title": "Progreso Latino",
+        "sources": [],
+        "hideTitle": true,
+        "tileShape": "SQUARE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/title/progreso-latino.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/cover/ProgresoLatino.webp",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/addons/hero/progresoLatino.webp"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "community": {
+      "id": "colecci-n-en-espa-ol-completa-creada-por-donpuercotroll",
+      "version": 1,
+      "installMode": "copy",
+      "installedAt": 1788638903788,
+      "packCollectionId": "collection-cd89d8da",
+      "originalCollectionId": "collection-cd89d8da"
+    },
+    "showAllTab": false,
+    "backdropImageUrl": "https://i.postimg.cc/kM8xPtyq/Perfil-Terceario.png",
+    "focusGlowEnabled": false
+  },
+  {
+    "id": "collection-b530d60c-community-community",
+    "title": "Anime",
+    "folders": [
+      {
+        "id": "folder-08IC2WBN",
+        "title": "Descubre",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.2483"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.7766"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.81403"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.88469"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/title/descubre.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/cover/descubre.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.2483"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.7766"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.81403"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.88469"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/hero/descubre.webp"
+      },
+      {
+        "id": "folder-9RP4Z63N",
+        "title": "Estudios",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.131283"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.137610"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.killimanjaro_iris.kyotoanimation-works"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.ohinin1357.ufotable"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.ohinin1357.madhosue"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.ohinin1357.bones"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/title/studio.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/cover/studio.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.131283"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.137610"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.killimanjaro_iris.kyotoanimation-works"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.ohinin1357.ufotable"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.ohinin1357.madhosue"
+          },
+          {
+            "type": "all",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.ohinin1357.bones"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/hero/studio.webp"
+      },
+      {
+        "id": "folder-JQ8I3SCI",
+        "title": "Isekai & Fantasia",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.198353"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.66764"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.156854"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.139868"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/title/isekai.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/cover/isekai.webp",
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.198353"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.66764"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.156854"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.139868"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/hero/isekai.webp"
+      },
+      {
+        "id": "folder-CDMZH7S0",
+        "title": "Novedades",
+        "sources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.200803"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.84354"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.56371"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "provider": "addon",
+            "catalogId": "mdblist.107754"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "",
+        "focusGifUrl": "",
+        "heroVideoUrl": "",
+        "titleLogoUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/title/otros.webp",
+        "coverImageUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/cover/otros.webp",
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.200803"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.84354"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.56371"
+          },
+          {
+            "type": "series",
+            "genre": "None",
+            "addonId": "aio-metadata",
+            "catalogId": "mdblist.107754"
+          }
+        ],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/elillod22/Nuvio-Images/refs/heads/main/NuvioColection/anime/hero/otros.webp"
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "FOLLOW_LAYOUT",
+    "community": {
+      "id": "colecci-n-en-espa-ol-completa-creada-por-donpuercotroll",
+      "version": 1,
+      "installMode": "copy",
+      "installedAt": 1788638903788,
+      "packCollectionId": "collection-b530d60c-community",
+      "originalCollectionId": "collection-b530d60c-community"
+    },
+    "showAllTab": false,
+    "backdropImageUrl": "https://i.postimg.cc/kM8xPtyq/Perfil-Terceario.png",
+    "focusGlowEnabled": false
+  }
+]

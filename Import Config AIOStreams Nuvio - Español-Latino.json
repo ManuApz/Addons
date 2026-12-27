@@ -1,0 +1,497 @@
+{
+  "services": [
+    {
+      "id": "realdebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "alldebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "premiumize",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "debridlink",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "torbox",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "offcloud",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "putio",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "easynews",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "easydebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "pikpak",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "seedr",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "debrider",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "nzbdav",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "altmount",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "stremio_nntp",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "stremthru_newz",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "aiostreams",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "torrin",
+      "enabled": false,
+      "credentials": {}
+    }
+  ],
+  "presets": [],
+  "formatter": {
+    "id": "custom",
+    "definitions": {
+      "custom": {
+        "name": "{stream.filename::~UNRATED[\"🔞\"||\"✅\"]} {stream.season::exists::and::stream.episode::exists[\"{metadata.title::truncate(25)} ({metadata.year}) T{stream.season}-E{stream.episode}\"||\"{metadata.title::truncate(30)} ({metadata.year})\"]}\n\n{stream.resolution::=2160p[\"4K\"||\"\"]}{stream.resolution::=1440p[\"1440p\"||\"\"]}{stream.resolution::=1080p[\"1080p\"||\"\"]}{stream.resolution::=720p[\"720p\"||\"\"]}{stream.resolution::=2160p::or::stream.resolution::=1440p::or::stream.resolution::=1080p::or::stream.resolution::=720p[\"\"||\"SD\"]}{stream.filename::~60FPS[\" 60 FPS\"||\"\"]}{stream.filename::~59.94FPS[\" 60 FPS\"||\"\"]}{stream.quality::exists[\"︱{stream.quality}\"||\"︱Web-DL\"]}{stream.visualTags::~DV[\"︱Vision\"||\"\"]}{stream.visualTags::~IMAX[\"︱IMAX\"||\"\"]}{stream.visualTags::~DV::or::stream.visualTags::~IMAX[\"\"||\"︱HDR\"]}{stream.size::exists[\"︱{stream.size::rbytes10}\"||\"︱NO SIZE\"]}\n\nAUDIO  󠁯·  {stream.uLanguages::exists[\"{stream.uLanguageEmojis::slice(0, 2)::join(' 󠁯󠁯 ·  ')::replace('💃🏻','🇲🇽 LATINO')::replace('🇪🇸','🇪🇸 ESPAÑOL')::replace('🇬🇧','🇺🇸 INGLÉS')::replace('🇰🇷','🇰🇷 KOREANO')::replace('🇯🇵','🇯🇵 JAPONÉS')::replace('🇵🇹','🇵🇹 PORTUGUÉS')::replace('🇮🇳','🇮🇳 HINDI')::replace('🇨🇳','🇨🇳 CHINO')::replace('🇫🇷','🇫🇷 FRANCÉS')::replace('🇮🇹','🇮🇹 ITALIANO')::replace('🇹🇷','🇹🇷 TURCO')::replace('🇷🇺','🇷🇺 RUSO')::replace('🇩🇪','🇩🇪 ALEMÁN')::replace('🇵🇱','🇵🇱 POLACO')::replace('🇹🇭','🇹🇭 TAILANDÉS')::replace('🇸🇪','🇸🇪 SUECO')::replace('🇳🇴','🇳🇴 NORUEGO')::replace('🇭🇷','🇭🇷 CROATA')::replace('🇺🇦','🇺🇦 UCRANIA')::replace('🇩🇰','🇩🇰 DANÉS')::replace('🇮🇩','🇮🇩 INDONESIO')::replace('🇳🇱','🇳🇱 NEERLANDÉS')::replace('🇸🇦','🇸🇦 ÁRABE')::replace('🇧🇷','🇧🇷 PT-BRASIL')::replace('🇧🇩','🇧🇩 BENGALÍ')::replace('🇵🇰','🇵🇰 PUNJABI')::replace('🇻🇳','🇻🇳 VIETNAMITA')::replace('🇮🇱','🇮🇱 HEBREO')::replace('🇬🇷','🇬🇷 GRIEGO')::replace('🇱🇹','🇱🇹 LITUANO')::replace('🇪🇪','🇪🇪 ESTONIO')::replace('🇨🇿','🇨🇿 CHECO')::replace('🇸🇰','🇸🇰 ESLOVACO')::replace('🇭🇺','🇭🇺 HÚNGARO')::replace('🇷🇴','🇷🇴 RUMANO')::replace('🇧🇬','🇧🇬 BÚLGARO')::replace('🇷🇸','🇷🇸 SERBIO')::replace('🇸🇮','🇸🇮 ESLOVENO')::replace('🇫🇮','🇫🇮 FINLANDÉS')::replace('🇲🇾','🇲🇾 MALAYO')::truncate(25)}\"||\"🇪🇳 DESCONOCIDO\"]}{stream.subbed::istrue::and::stream.uSubtitles::exists[\"  ·  SUB\"||\"\"]} \n\nVia 🐇 {addon.name}",
+        "description": ""
+      },
+      "overrides": {
+        "gdrive": {
+          "name": "{stream.proxied::istrue[\"🕵️ \"||\"\"]}{stream.private::istrue[\"🔑 \"||\"\"]}{stream.type::=p2p[\"[P2P] \"||\"\"]}{service.shortName::exists[\"[{service.shortName}\"||\"\"]}{service.cached::istrue[\"⚡] \"||\"\"]}{service.cached::isfalse[\"⏳] \"||\"\"]}{addon.name}{stream.library::istrue[\" (Your Media)\"||\"\"]} {stream.resolution::exists[\"{stream.resolution}\"||\"\"]}{stream.seadexBest::istrue[\" (Best)\"||\"\"]}{stream.seadex::istrue::and::stream.seadexBest::isfalse[\" (SeaDex Alt.)\"||\"\"]}{stream.rseMatched::exists::and::stream.seadex::isfalse::and::stream.rseMatched::string::~T1::or::stream.rseMatched::string::~T2::or::stream.rseMatched::string::~T3::or::stream.rseMatched::string::~T4::or::stream.rseMatched::string::~T5::or::stream.rseMatched::string::~T6::or::stream.rseMatched::string::~T7::or::stream.rseMatched::string::~T8[\" ({stream.rseMatched::first})\"||\"\"]}{stream.regexMatched::exists::and::stream.rseMatched::exists::isfalse::and::stream.seadex::isfalse[\" ({stream.regexMatched})\"||\"\"]}",
+          "description": "🎬{stream.quality::exists[\" {stream.quality} \"||\"\"]} {stream.visualTags::exists[\" {stream.visualTags::join(' | ')} \"||\"\"]}\n{stream.audioTags::exists[\"❯ {stream.audioTags::join('  ❯ ')}\"||\"\"]}\n{stream.languageEmojis::exists[\"❯  {stream.languageCodes::join('  ')}\"||\"\"]} \n{stream.size::>0[\"❯ {stream.size::bytes} \"||\"\"]}"
+        },
+        "lightgdrive": {
+          "name": "{stream.proxied::istrue[\"🕵️ \"||\"\"]}{stream.private::istrue[\"🔑 \"||\"\"]}{stream.type::=p2p[\"[P2P] \"||\"\"]}{service.shortName::exists[\"[{service.shortName}\"||\"\"]}{stream.library::istrue[\"☁️\"||\"\"]}{service.cached::istrue[\"⚡] \"||\"\"]}{service.cached::isfalse[\"⏳] \"||\"\"]}{addon.name}{stream.resolution::exists[\" {stream.resolution}\"||\"\"]}{stream.seadexBest::istrue[\" (Best)\"||\"\"]}{stream.seadex::istrue::and::stream.seadexBest::isfalse[\" (SeaDex Alt.)\"||\"\"]}{stream.rseMatched::exists::and::stream.seadex::isfalse::and::stream.rseMatched::string::~T1::or::stream.rseMatched::string::~T2::or::stream.rseMatched::string::~T3::or::stream.rseMatched::string::~T4::or::stream.rseMatched::string::~T5::or::stream.rseMatched::string::~T6::or::stream.rseMatched::string::~T7::or::stream.rseMatched::string::~T8[\" ({stream.rseMatched::first})\"||\"\"]}{stream.regexMatched::exists::and::stream.rseMatched::exists::isfalse::and::stream.seadex::isfalse[\" ({stream.regexMatched})\"||\"\"]}\n\n",
+          "description": "{stream.title}{stream.year::exists[\" ({stream.year})\"||\"\"]}\n{stream.seasonEpisode::exists[\"{stream.seasonEpisode::first}\"||\"\"]}{stream.seasonEpisode::exists[\"-{stream.seasonEpisode::last}\"||\"\"]}\n{stream.visualTags::~HDR::istrue[\"🎞️ HDR\"||\"\"]}{stream.visualTags::~DV::istrue[\"🎥 Dolby Vision\"||\"\"]}\n🎧 {stream.audioTags::exists[\"{stream.audioTags::join(' ')}\"||\"Unknow\"]} 📦 {stream.size::>0[\"{stream.size::bytes}\"||\"Unknow\"]}\n🌎 {stream.languageCodes::exists[\"{stream.languageCodes::join(' • ')}\"||\"Unknow\"]}"
+        },
+        "prism": {
+          "name": "{addon.name} | {stream.title}{stream.seasonEpisode::exists[\" – {stream.seasonEpisode}\"||\"\"]}",
+          "description": "{stream.quality::exists[\"✦ {stream.quality}\"||\"\"]} ⛶ {stream.visualTags::exists[\"{stream.visualTags::join(' | ')}\"||\"N/A\"]}{stream.encode::exists[\"  · {stream.encode}\"||\"  · N/A\"]}\n♫ {stream.audioTags::exists[\"{stream.audioTags::join(' | ')}\"||\"N/A\"]}{stream.audioChannels::exists[\"  ∿ {stream.audioChannels::join(' ')}\"||\"\"]}\n⛁ {stream.size::>0[\"{stream.size::rbytes}\"||\"\"]}\n\n"
+        }
+      },
+      "saved": {
+        "My Formatter v1.0": {
+          "name": "TorBox\n\n{stream.resolution::=2160p[\"4K\"||\"\"]}{stream.resolution::=1440p[\"1440p\"||\"\"]}{stream.resolution::=1080p[\"1080p\"||\"\"]}{stream.resolution::=720p[\"720p\"||\"\"]}{stream.resolution::=2160p::or::stream.resolution::=1440p::or::stream.resolution::=1080p::or::stream.resolution::=720p[\"\"||\"\"]}\n\n{stream.filename::~60FPS[\"60 FPS\"||\"\"]}{stream.filename::~59.94FPS[\"60 FPS\"||\"\"]}",
+          "description": "{stream.filename::~UNRATED[\"🔞\"||\"✅\"]} {stream.season::exists::and::stream.episode::exists[\"{metadata.title::truncate(15)} ({metadata.year}) T{stream.season}-E{stream.episode}\"||\"{metadata.title::truncate(20)} ({metadata.year})\"]}\n\n{stream.quality::exists[\"{stream.quality}\"||\"WEB-DL\"]}{stream.visualTags::~DV[\"  ·  Vision\"||\"\"]}{stream.visualTags::~IMAX[\"  ·  IMAX\"||\"\"]}{stream.visualTags::~HDR10[\"  ·  HDR10\"||\"\"]}{stream.visualTags::~DV::or::stream.visualTags::~IMAX::or::stream.visualTags::~HDR10[\"\"||\"  ·  HDR\"]}{stream.size::exists[\"  ·  {stream.size::rbytes}\"||\"  ·  NO SIZE\"]}\n\nAUDIO  ·  {stream.uLanguages::exists[\"{stream.uLanguageEmojis::slice(0, 1)::join('  ·  ')::replace('💃🏻','🇲🇽 LATINO')::replace('🇪🇸','🇪🇸 ESPAÑOL')::replace('🇬🇧','🇺🇸 INGLÉS')::replace('🇰🇷','🇰🇷 KOREANO')::replace('🇯🇵','🇯🇵 JAPONÉS')::replace('🇵🇹','🇵🇹 PORTUGUÉS')::replace('🇮🇳','🇮🇳 HINDI')::replace('🇨🇳','🇨🇳 CHINO')::replace('🇫🇷','🇫🇷 FRANCÉS')::replace('🇮🇹','🇮🇹 ITALIANO')::replace('🇹🇷','🇹🇷 TURCO')::replace('🇷🇺','🇷🇺 RUSO')::replace('🇩🇪','🇩🇪 ALEMÁN')::replace('🇵🇱','🇵🇱 POLACO')::replace('🇹🇭','🇹🇭 TAILANDÉS')::replace('🇸🇪','🇸🇪 SUECO')::replace('🇳🇴','🇳🇴 NORUEGO')::replace('🇭🇷','🇭🇷 CROATA')::replace('🇺🇦','🇺🇦 UCRANIANO')::replace('🇩🇰','🇩🇰 DANÉS')::replace('🇮🇩','🇮🇩 INDONESIO')::replace('🇳🇱','🇳🇱 NEERLANDÉS')::replace('🇸🇦','🇸🇦 ÁRABE')::replace('🇧🇷','🇧🇷 PT-BRASIL')::replace('🇧🇩','🇧🇩 BENGALÍ')::replace('🇵🇰','🇵🇰 PUNJABI')::replace('🇻🇳','🇻🇳 VIETNAMITA')::replace('🇮🇱','🇮🇱 HEBREO')::replace('🇬🇷','🇬🇷 GRIEGO')::replace('🇱🇹','🇱🇹 LITUANO')::replace('🇪🇪','🇪🇪 ESTONIO')::replace('🇨🇿','🇨🇿 CHECO')::replace('🇸🇰','🇸🇰 ESLOVACO')::replace('🇭🇺','🇭🇺 HÚNGARO')::replace('🇷🇴','🇷🇴 RUMANO')::replace('🇧🇬','🇧🇬 BÚLGARO')::replace('🇷🇸','🇷🇸 SERBIO')::replace('🇸🇮','🇸🇮 ESLOVENO')::replace('🇫🇮','🇫🇮 FINLANDÉS')::replace('🇲🇾','🇲🇾 MALAYO')::truncate(25)}\"||\"🇪🇳 DESCONOCIDO\"]}{stream.subbed::istrue::and::stream.uSubtitles::exists[\"  ·  SUB\"||\"\"]}\n\nVia 🐇 {addon.name}"
+        }
+      }
+    }
+  },
+  "preferredQualities": [
+    "BluRay REMUX",
+    "WEB-DL",
+    "BluRay",
+    "WEBRip",
+    "DVD REMUX",
+    "HDTV",
+    "Unknown"
+  ],
+  "preferredResolutions": [
+    "2160p",
+    "1440p",
+    "1080p",
+    "720p",
+    "Unknown"
+  ],
+  "excludedQualities": [
+    "CAM",
+    "SCR",
+    "TS",
+    "TC",
+    "HDRip",
+    "HC HD-Rip",
+    "DVDRip"
+  ],
+  "excludedVisualTags": [
+    "3D"
+  ],
+  "sortCriteria": {
+    "global": [
+      {
+        "key": "cached",
+        "direction": "desc"
+      },
+      {
+        "key": "resolution",
+        "direction": "desc"
+      },
+      {
+        "key": "language",
+        "direction": "desc"
+      },
+      {
+        "key": "quality",
+        "direction": "desc"
+      },
+      {
+        "key": "size",
+        "direction": "desc"
+      },
+      {
+        "key": "visualTag",
+        "direction": "desc"
+      },
+      {
+        "key": "audioTag",
+        "direction": "desc"
+      },
+      {
+        "key": "service",
+        "direction": "desc"
+      },
+      {
+        "key": "addon",
+        "direction": "desc"
+      }
+    ],
+    "movies": [],
+    "series": [],
+    "anime": [],
+    "cached": [],
+    "uncached": [],
+    "cachedMovies": [],
+    "uncachedMovies": [],
+    "cachedSeries": [],
+    "uncachedSeries": [],
+    "cachedAnime": [],
+    "uncachedAnime": []
+  },
+  "posterService": "rpdb",
+  "deduplicator": {
+    "enabled": true,
+    "excludeAddons": [],
+    "keys": [
+      "infoHash",
+      "smartDetect",
+      "filename"
+    ],
+    "cached": "single_result",
+    "uncached": "single_result",
+    "p2p": "single_result",
+    "smartDetectAttributes": [
+      "size",
+      "resolution",
+      "quality",
+      "visualTags",
+      "audioTags",
+      "audioChannels",
+      "languages",
+      "encode",
+      "edition",
+      "remastered"
+    ],
+    "merge": {
+      "fields": []
+    }
+  },
+  "autoPlay": {
+    "attributes": [
+      "resolution",
+      "quality"
+    ]
+  },
+  "cacheAndPlay": {
+    "streamTypes": [
+      "usenet"
+    ]
+  },
+  "statistics": {
+    "statsToShow": [
+      "addon",
+      "filter"
+    ]
+  },
+  "digitalReleaseFilter": {
+    "enabled": false,
+    "tolerance": 0,
+    "requestTypes": [],
+    "addons": []
+  },
+  "ageRangeTypes": [
+    "usenet"
+  ],
+  "seasonEpisodeMatching": {
+    "enabled": true,
+    "strict": true,
+    "requestTypes": [
+      "series",
+      "tv",
+      "anime"
+    ],
+    "addons": []
+  },
+  "episodeTitleMatching": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "languageInference": {
+    "sources": []
+  },
+  "yearMatching": {
+    "enabled": false,
+    "tolerance": 0,
+    "strict": false,
+    "strictTypes": [
+      "movie"
+    ],
+    "useInitialAirDate": false,
+    "requestTypes": [],
+    "addons": []
+  },
+  "titleMatching": {
+    "mode": "exact",
+    "similarityThreshold": 1,
+    "enabled": true,
+    "requestTypes": [],
+    "addons": []
+  },
+  "precacheNextEpisode": true,
+  "precacheSingleStream": true,
+  "precacheSelector": "true ? uncached(streams) : []",
+  "enableSeadex": true,
+  "regexOverrides": [],
+  "checkOwned": true,
+  "showChanges": false,
+  "addonName": "AIOStreams",
+  "excludedResolutions": [
+    "144p",
+    "240p",
+    "360p",
+    "480p",
+    "576p"
+  ],
+  "includedResolutions": [],
+  "requiredResolutions": [],
+  "includedQualities": [],
+  "requiredQualities": [],
+  "excludedLanguages": [],
+  "includedLanguages": [],
+  "requiredLanguages": [],
+  "preferredLanguages": [
+    "Latino",
+    "Spanish",
+    "Original"
+  ],
+  "excludedSubtitles": [],
+  "includedSubtitles": [],
+  "requiredSubtitles": [],
+  "preferredSubtitles": [
+    "Latino",
+    "Spanish"
+  ],
+  "includedVisualTags": [],
+  "requiredVisualTags": [],
+  "preferredVisualTags": [],
+  "excludedAudioTags": [],
+  "includedAudioTags": [],
+  "requiredAudioTags": [],
+  "preferredAudioTags": [],
+  "excludedAudioChannels": [],
+  "includedAudioChannels": [],
+  "requiredAudioChannels": [],
+  "preferredAudioChannels": [],
+  "excludedStreamTypes": [],
+  "includedStreamTypes": [],
+  "requiredStreamTypes": [],
+  "preferredStreamTypes": [],
+  "excludedEncodes": [],
+  "includedEncodes": [],
+  "requiredEncodes": [],
+  "preferredEncodes": [
+    "AVC",
+    "HEVC",
+    "AV1",
+    "XviD",
+    "DivX",
+    "Unknown"
+  ],
+  "requiredReleaseGroups": [],
+  "requiredKeywords": [],
+  "includedKeywords": [],
+  "excludedKeywords": [
+    "TurkSeeD",
+    "YTS.MX",
+    "yts.mx",
+    "1XBET",
+    "1xbet",
+    "Tscr",
+    "TELESYNC",
+    "Telesync",
+    "telesync",
+    "TELECINE",
+    "telecine"
+  ],
+  "preferredKeywords": [
+    "Dual-Lat",
+    "dual-lat",
+    "DUAL-LAT",
+    "Lat",
+    "lat",
+    "LAT",
+    "Latino",
+    "LATINO",
+    "latino",
+    "Cinecalidad",
+    "cinecalidad",
+    "CINECALIDAD",
+    "Spa",
+    "spa",
+    "ESP",
+    "Spanish",
+    "SPANISH",
+    "spanish"
+  ],
+  "seederRangeTypes": [],
+  "excludeCachedFromAddons": [],
+  "excludeCachedFromServices": [],
+  "excludeCachedFromStreamTypes": [],
+  "excludeUncached": true,
+  "excludeUncachedFromAddons": [],
+  "excludeUncachedFromServices": [],
+  "excludeUncachedFromStreamTypes": [],
+  "excludedStreamExpressions": [
+    {
+      "expression": "count(cached(streams)) > 0 ? uncached(streams) : []",
+      "enabled": true
+    },
+    {
+      "expression": "uncached(streams)",
+      "enabled": true
+    },
+    {
+      "expression": "/* Exclude Low Quality */ quality(streams, 'CAM', 'SCR', 'HDRip', 'TS', 'TC', 'HC HD-Rip')",
+      "enabled": true
+    }
+  ],
+  "dynamicAddonFetching": {
+    "enabled": false,
+    "condition": "count(cached(totalStreams))>5 or totalTimeTaken > 5000"
+  },
+  "groups": {
+    "enabled": false,
+    "behaviour": "parallel"
+  },
+  "proxy": {
+    "id": "mediaflow",
+    "proxiedAddons": [],
+    "proxiedServices": []
+  },
+  "resultLimits": {
+    "global": 15,
+    "resolution": 5,
+    "mode": "independent"
+  },
+  "size": {
+    "global": {
+      "movies": [
+        500000000,
+        100000000000
+      ],
+      "series": [
+        0,
+        100000000000
+      ],
+      "anime": [
+        0,
+        100000000000
+      ]
+    },
+    "resolution": {
+      "2160p": {
+        "movies": [
+          0,
+          100000000000
+        ],
+        "series": [
+          0,
+          100000000000
+        ],
+        "anime": [
+          0,
+          100000000000
+        ]
+      }
+    }
+  },
+  "bitrate": {
+    "useMetadataRuntime": true,
+    "global": {
+      "movies": [
+        0,
+        250000000
+      ]
+    },
+    "resolution": {
+      "144p": {
+        "series": [
+          0,
+          250000000
+        ]
+      },
+      "480p": {
+        "anime": [
+          0,
+          250000000
+        ]
+      }
+    }
+  },
+  "hideErrors": true,
+  "hideErrorsForResources": [
+    "stream",
+    "subtitles",
+    "catalog",
+    "meta",
+    "addon_catalog"
+  ],
+  "catalogModifications": [],
+  "failover": {
+    "contentTypes": [
+      "usenet"
+    ]
+  }
+}

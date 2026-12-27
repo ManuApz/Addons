@@ -1,0 +1,5301 @@
+{
+  "version": 1,
+  "exportedAt": "2026-09-12T21:10:56.327Z",
+  "catalogs": [
+    {
+      "id": "mdblist.201247",
+      "type": "movie",
+      "name": "Últimos estrenos de esta semana",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 2856,
+        "url": "https://mdblist.com/lists/tomrossify/movie-collections-new-sequel-premieres",
+        "mediatype": "movie",
+        "author": "tomrossify"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Estrenos"
+      ]
+    },
+    {
+      "id": "mdblist.170874",
+      "type": "series",
+      "name": "Últimos estrenos de esta semana",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 300,
+        "url": "https://mdblist.com/lists/savantgarde/latest-shows",
+        "mediatype": "show",
+        "author": "savantgarde"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Estrenos"
+      ]
+    },
+    {
+      "id": "mdblist.86829",
+      "type": "series",
+      "name": "Últimos documentales estrenados",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 114,
+        "url": "https://mdblist.com/lists/amything/documentary-premiers-tv",
+        "mediatype": "show",
+        "author": "amything"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Estrenos"
+      ]
+    },
+    {
+      "id": "mdblist.58886",
+      "type": "series",
+      "name": "Lo más nuevo en Mini Series",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 27,
+        "url": "https://mdblist.com/lists/amything/mini-series-premiers",
+        "mediatype": "show",
+        "author": "amything"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Estrenos"
+      ]
+    },
+    {
+      "id": "tmdb.trending",
+      "name": "Lo que todo el mundo esta viendo según TMDB",
+      "type": "movie",
+      "source": "tmdb",
+      "enabled": true,
+      "showInHome": false,
+      "enableRatingPosters": true,
+      "randomizePerPage": false,
+      "displayType": "movie",
+      "tags": [
+        "Ahora en Nuvio",
+        "Tendencia"
+      ]
+    },
+    {
+      "id": "tmdb.trending",
+      "name": "Lo que todo el mundo esta viendo según TMDB",
+      "type": "series",
+      "source": "tmdb",
+      "enabled": true,
+      "showInHome": false,
+      "enableRatingPosters": true,
+      "randomizePerPage": false,
+      "displayType": "series",
+      "tags": [
+        "Ahora en Nuvio",
+        "Tendencia"
+      ]
+    },
+    {
+      "id": "mdblist.88468",
+      "type": "movie",
+      "name": "Los ánimes que todos estan viendo",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/trending-anime-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Tendencia"
+      ]
+    },
+    {
+      "id": "mdblist.16086",
+      "type": "series",
+      "name": "Dramas Coreanos mas vistos por la gente",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 123,
+        "url": "https://mdblist.com/lists/fuzi0n/asian-tv-trending",
+        "mediatype": "show",
+        "author": "fuzi0n"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Tendencia"
+      ]
+    },
+    {
+      "id": "mdblist.6506",
+      "type": "movie",
+      "name": "Las mejores 25 recomendaciones de la semana",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 25,
+        "url": "https://mdblist.com/lists/tonkapug/top-25-movies-of-the-week",
+        "mediatype": "movie",
+        "author": "tonkapug"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Recomendaciones"
+      ]
+    },
+    {
+      "id": "mdblist.83109",
+      "type": "movie",
+      "name": "La mas recomendadas según su puntuación en Metacritic",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 6227,
+        "url": "https://mdblist.com/lists/user58/lnr-recommended-movies",
+        "mediatype": "movie",
+        "author": "user58"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Recomendaciones"
+      ]
+    },
+    {
+      "id": "mdblist.31380",
+      "type": "series",
+      "name": "Las mejores 25 recomendaciones de la semana",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 25,
+        "url": "https://mdblist.com/lists/tonkapug/top-25-recommended-tv-shows-of-the-week",
+        "mediatype": "show",
+        "author": "tonkapug"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Recomendaciones"
+      ]
+    },
+    {
+      "id": "mdblist.99273",
+      "type": "series",
+      "name": "La mas recomendadas según su puntuación en Metacritic",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 173,
+        "url": "https://mdblist.com/lists/kirbskol/recommended-shows",
+        "mediatype": "show",
+        "author": "kirbskol"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Recomendaciones"
+      ]
+    },
+    {
+      "id": "mdblist.1628",
+      "type": "movie",
+      "name": "Las más vistas de la semana por encima del 70",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 46,
+        "url": "https://mdblist.com/lists/naq90/most-watched-movies-of-the-week-above-70-ranking",
+        "mediatype": "movie",
+        "author": "naq90"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Ranking"
+      ]
+    },
+    {
+      "id": "mdblist.201111",
+      "type": "movie",
+      "name": "Las mejores de todos los tiempos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 4876,
+        "url": "https://mdblist.com/lists/rswwalker-zkgk1y/movies-of-all-time-by-ranking",
+        "mediatype": "movie",
+        "author": "rswwalker-zkgk1y"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Ranking"
+      ]
+    },
+    {
+      "id": "mdblist.201113",
+      "type": "series",
+      "name": "Las mejores de todos los tiempos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 1946,
+        "url": "https://mdblist.com/lists/rswwalker-zkgk1y/series-of-all-time-by-ranking",
+        "mediatype": "show",
+        "author": "rswwalker-zkgk1y"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Ranking"
+      ]
+    },
+    {
+      "id": "mdblist.125105",
+      "type": "series",
+      "name": "Los ánimes mejor calificados en Ranking",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 284,
+        "url": "https://mdblist.com/lists/quetzakoatlus/anime-by-rating",
+        "mediatype": "show",
+        "author": "quetzakoatlus"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Ranking"
+      ]
+    },
+    {
+      "id": "tmdb.top",
+      "name": "Lo más popular de hoy",
+      "type": "movie",
+      "source": "tmdb",
+      "enabled": true,
+      "showInHome": false,
+      "enableRatingPosters": true,
+      "randomizePerPage": false,
+      "displayType": "movie",
+      "tags": [
+        "Ahora en Nuvio",
+        "Populares"
+      ]
+    },
+    {
+      "id": "mdblist.121922",
+      "type": "movie",
+      "name": "Las más populares para los pequeños en casa",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/animationanime-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Populares"
+      ]
+    },
+    {
+      "id": "tmdb.top",
+      "name": "Lo más popular de hoy",
+      "type": "series",
+      "source": "tmdb",
+      "enabled": true,
+      "showInHome": false,
+      "enableRatingPosters": true,
+      "randomizePerPage": false,
+      "displayType": "series",
+      "tags": [
+        "Ahora en Nuvio",
+        "Populares"
+      ]
+    },
+    {
+      "id": "mdblist.133223",
+      "type": "series",
+      "name": "Dramas Chinos más populares de la semana",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 8813,
+        "url": "https://mdblist.com/lists/joeeys/popular-chinese-dramas",
+        "mediatype": "show",
+        "author": "joeeys"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Populares"
+      ]
+    },
+    {
+      "id": "mdblist.6928",
+      "type": "series",
+      "name": "Lo que todos estan viendo en Ánime",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 267,
+        "url": "https://mdblist.com/lists/breon64/popular-anime",
+        "mediatype": "show",
+        "author": "breon64"
+      },
+      "tags": [
+        "Ahora en Nuvio",
+        "Populares"
+      ]
+    },
+    {
+      "id": "flixpatrol.netflix.pe.movie",
+      "type": "movie",
+      "name": "Las 10 más populares en Netflix",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "tags": [
+        "Plataforma Streaming",
+        "Netflix"
+      ]
+    },
+    {
+      "id": "mdblist.86752",
+      "type": "movie",
+      "name": "Recien agregadas en Netflix",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-netflix-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Netflix"
+      ]
+    },
+    {
+      "id": "flixpatrol.netflix.pe.series",
+      "type": "series",
+      "name": "Las 10 más populares en Netflix",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "tags": [
+        "Plataforma Streaming",
+        "Netflix"
+      ]
+    },
+    {
+      "id": "mdblist.86751",
+      "type": "series",
+      "name": "Recien agregadas en Netflix",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-netflix-tv-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Netflix"
+      ]
+    },
+    {
+      "id": "flixpatrol.amazon-prime.pe.movie",
+      "type": "movie",
+      "name": "Las 10 más populares en Prime Video",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "tags": [
+        "Plataforma Streaming",
+        "Prime Video"
+      ]
+    },
+    {
+      "id": "mdblist.86755",
+      "type": "movie",
+      "name": "Recien agregadas en Prime Video",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-amazon-prime-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Prime Video"
+      ]
+    },
+    {
+      "id": "flixpatrol.amazon-prime.pe.series",
+      "type": "series",
+      "name": "Las 10 más populares en Prime Video",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "tags": [
+        "Plataforma Streaming",
+        "Prime Video"
+      ]
+    },
+    {
+      "id": "mdblist.86753",
+      "type": "series",
+      "name": "Recien agregadas en Prime Video",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-amazon-prime-tv-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Prime Video"
+      ]
+    },
+    {
+      "id": "flixpatrol.hbo-max.pe.movie",
+      "type": "movie",
+      "name": "Las 10 más populares en HBO Max",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "tags": [
+        "Plataforma Streaming",
+        "HBO Max"
+      ]
+    },
+    {
+      "id": "mdblist.89647",
+      "type": "movie",
+      "name": "Recien agregadas en HBO Max",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-max-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "HBO Max"
+      ]
+    },
+    {
+      "id": "flixpatrol.hbo-max.pe.series",
+      "type": "series",
+      "name": "Las 10 más populares en HBO Max",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "tags": [
+        "Plataforma Streaming",
+        "HBO Max"
+      ]
+    },
+    {
+      "id": "mdblist.89649",
+      "type": "series",
+      "name": "Recien agregadas en HBO Max",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-max-tv-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "HBO Max"
+      ]
+    },
+    {
+      "id": "flixpatrol.apple-tv.pe.movie",
+      "type": "movie",
+      "name": "Las 10 más populares en Apple TV+",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "tags": [
+        "Plataforma Streaming",
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "mdblist.86757",
+      "type": "movie",
+      "name": "Recien agregadas en Apple TV+",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 86,
+        "url": "https://mdblist.com/lists/snoak/latest-apple-tv-plus-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "flixpatrol.apple-tv.pe.series",
+      "type": "series",
+      "name": "Las 10 más populares en Apple TV+",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "tags": [
+        "Plataforma Streaming",
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "mdblist.86756",
+      "type": "series",
+      "name": "Recien agregadas en Apple TV+",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 166,
+        "url": "https://mdblist.com/lists/snoak/latest-apple-tv-plus-tv-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Apple TV"
+      ]
+    },
+    {
+      "id": "flixpatrol.disney.pe.movie",
+      "type": "movie",
+      "name": "Las 10 más populares en Disney Plus",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "tags": [
+        "Plataforma Streaming",
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": "mdblist.86759",
+      "type": "movie",
+      "name": "Recien agregadas en Disney Plus",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-disney-plus-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": "mdblist.6114",
+      "type": "movie",
+      "name": "Lo mejor en Disney Pixar para niños",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 175,
+        "url": "https://mdblist.com/lists/renatabplus3/pixar-dynamic",
+        "mediatype": "movie",
+        "author": "renatabplus3"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": "flixpatrol.disney.pe.series",
+      "type": "series",
+      "name": "Las 10 más populares en Disney Plus",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "tags": [
+        "Plataforma Streaming",
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": "mdblist.86758",
+      "type": "series",
+      "name": "Recien agregadas en Disney Plus",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-disney-plus-tv-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": "mdblist.15771",
+      "type": "series",
+      "name": "Lo mejor en Disney Channel para niños",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 292,
+        "url": "https://mdblist.com/lists/awesomeaustn/disney-channel-shows",
+        "mediatype": "show",
+        "author": "awesomeaustn"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Disney Plus"
+      ]
+    },
+    {
+      "id": "flixpatrol.paramount.pe.movie",
+      "type": "movie",
+      "name": "Las 10 más populares en Paramount+",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "tags": [
+        "Plataforma Streaming",
+        "Paramount"
+      ]
+    },
+    {
+      "id": "mdblist.86762",
+      "type": "movie",
+      "name": "Recien agregadas en Paramount+",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 161,
+        "url": "https://mdblist.com/lists/snoak/latest-paramount-plus-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Paramount"
+      ]
+    },
+    {
+      "id": "flixpatrol.paramount.pe.series",
+      "type": "series",
+      "name": "Las 10 más populares en Paramount+",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "tags": [
+        "Plataforma Streaming",
+        "Paramount"
+      ]
+    },
+    {
+      "id": "mdblist.86761",
+      "type": "series",
+      "name": "Recien agregadas en Paramount+",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-paramount-plus-tv-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Paramount"
+      ]
+    },
+    {
+      "id": "mdblist.177573",
+      "type": "movie",
+      "name": "Las 10 más populares en Crunchyroll",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 10,
+        "url": "https://mdblist.com/lists/harmes7/crunchyroll-top-10-movies-4fbjjyjdxu",
+        "mediatype": "movie",
+        "author": "harmes7"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Crunchyroll"
+      ]
+    },
+    {
+      "id": "mdblist.177575",
+      "type": "movie",
+      "name": "Recien agregadas en Crunchyroll",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/harmes7/crunchyroll-latest-movies",
+        "mediatype": "movie",
+        "author": "harmes7"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Crunchyroll"
+      ]
+    },
+    {
+      "id": "mdblist.177576",
+      "type": "series",
+      "name": "Las 10 más populares en Crunchyroll",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 10,
+        "url": "https://mdblist.com/lists/harmes7/crunchyroll-top-10-series",
+        "mediatype": "show",
+        "author": "harmes7"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Crunchyroll"
+      ]
+    },
+    {
+      "id": "mdblist.177578",
+      "type": "series",
+      "name": "Recien agregadas en Crunchyroll",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/harmes7/crunchyroll-latest-series",
+        "mediatype": "show",
+        "author": "harmes7"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Crunchyroll"
+      ]
+    },
+    {
+      "id": "mdblist.130373",
+      "type": "movie",
+      "name": "Las 10 más populares en Peacock",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 10,
+        "url": "https://mdblist.com/lists/diimaan/peacock-top-10-movies",
+        "mediatype": "movie",
+        "author": "diimaan"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Peacock"
+      ]
+    },
+    {
+      "id": "mdblist.59915",
+      "type": "movie",
+      "name": "Recien agregadas en Peacock Premium",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/barfam/new-peacock-premium-movies",
+        "mediatype": "movie",
+        "author": "barfam"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Peacock"
+      ]
+    },
+    {
+      "id": "mdblist.181963",
+      "type": "series",
+      "name": "Las 10 más populares en Peacock",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 7,
+        "url": "https://mdblist.com/lists/fadetoblah/peacock-top-tv-shows",
+        "mediatype": "show",
+        "author": "fadetoblah"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Peacock"
+      ]
+    },
+    {
+      "id": "mdblist.59914",
+      "type": "series",
+      "name": "Recien agregadas en Peacock Premium",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/barfam/new-peacock-premium-shows",
+        "mediatype": "show",
+        "author": "barfam"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Peacock"
+      ]
+    },
+    {
+      "id": "mdblist.193363",
+      "type": "movie",
+      "name": "Las 25 mejores en Shudder hoy",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 25,
+        "url": "https://mdblist.com/lists/aaronglass/shudder-top-25-recent-movies",
+        "mediatype": "movie",
+        "author": "aaronglass"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Shudder"
+      ]
+    },
+    {
+      "id": "mdblist.168991",
+      "type": "movie",
+      "name": "Recien agregadas en Shudder",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-shudder-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Shudder"
+      ]
+    },
+    {
+      "id": "mdblist.73464",
+      "type": "movie",
+      "name": "Las mejores calificadas segun IMDB en Shudder",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/chevosaki/shudder-top-rated",
+        "mediatype": "movie",
+        "author": "chevosaki"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Shudder"
+      ]
+    },
+    {
+      "id": "mdblist.46733",
+      "type": "movie",
+      "name": "Contenido sin censura/filtro en Shudder",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 45,
+        "url": "https://mdblist.com/lists/slip79/shudder-content-high-filter",
+        "mediatype": "movie",
+        "author": "slip79"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Shudder"
+      ]
+    },
+    {
+      "id": "flixpatrol.rakuten-tv.global.movie",
+      "type": "movie",
+      "name": "Las 10 mejores en Rakuten TV",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "tags": [
+        "Plataforma Streaming",
+        "Rakuten Viki"
+      ]
+    },
+    {
+      "id": "mdblist.175114",
+      "type": "series",
+      "name": "Recien agregadas en Rakuten Viki",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 1008,
+        "url": "https://mdblist.com/lists/nyes34848/latest-viki-series",
+        "mediatype": "show",
+        "author": "nyes34848"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Rakuten Viki"
+      ]
+    },
+    {
+      "id": "flixpatrol.viki-tv.us.all",
+      "type": "all",
+      "name": "Las 10 mejores en Viki TV",
+      "enabled": true,
+      "showInHome": false,
+      "source": "flixpatrol",
+      "enableRatingPosters": true,
+      "displayType": "all",
+      "tags": [
+        "Plataforma Streaming",
+        "Rakuten Viki"
+      ]
+    },
+    {
+      "id": "mdblist.175110",
+      "type": "movie",
+      "name": "Recien agregadas en Rakuten Viki",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 355,
+        "url": "https://mdblist.com/lists/nyes34848/latest-viki-movie",
+        "mediatype": "movie",
+        "author": "nyes34848"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "Rakuten Viki"
+      ]
+    },
+    {
+      "id": "mdblist.52948",
+      "type": "movie",
+      "name": "Las mejores en VIX solo en Mexico",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 379,
+        "url": "https://mdblist.com/lists/alejakun/vix-movies-mx",
+        "mediatype": "movie",
+        "author": "alejakun"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "ViX"
+      ]
+    },
+    {
+      "id": "mdblist.122434",
+      "type": "series",
+      "name": "Exclusivas en ViX Premium",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 285,
+        "url": "https://mdblist.com/lists/xmachina/vix-premium-jikm4pgyxb",
+        "mediatype": "show",
+        "author": "xmachina"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "ViX"
+      ]
+    },
+    {
+      "id": "mdblist.52949",
+      "type": "series",
+      "name": "Las mejores en VIX solo en Mexico",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 375,
+        "url": "https://mdblist.com/lists/alejakun/vix-shows-mx",
+        "mediatype": "show",
+        "author": "alejakun"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "ViX"
+      ]
+    },
+    {
+      "id": "mdblist.122433",
+      "type": "movie",
+      "name": "Exclusivas en ViX Premium",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 258,
+        "url": "https://mdblist.com/lists/xmachina/vix-premium",
+        "mediatype": "movie",
+        "author": "xmachina"
+      },
+      "tags": [
+        "Plataforma Streaming",
+        "ViX"
+      ]
+    },
+    {
+      "id": "mdblist.2407",
+      "type": "movie",
+      "name": "Lo mejor valoradas en acción desde los 80s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 542,
+        "url": "https://mdblist.com/lists/hdlists/latest-hd-action-movies-from-1980-to-today",
+        "mediatype": "movie",
+        "author": "hdlists"
+      },
+      "tags": [
+        "Genero",
+        "Acción"
+      ]
+    },
+    {
+      "id": "mdblist.128037",
+      "type": "movie",
+      "name": "Últimos lanzamientos del género de Acción",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-action-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Acción"
+      ]
+    },
+    {
+      "id": "mdblist.91211",
+      "type": "movie",
+      "name": "Las más populares en todo el mundo",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/action-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Acción"
+      ]
+    },
+    {
+      "id": "mdblist.128029",
+      "type": "series",
+      "name": "Últimos lanzamientos del género de Acción",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-action-tv-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Acción"
+      ]
+    },
+    {
+      "id": "mdblist.2408",
+      "type": "movie",
+      "name": "Los dramas mejor valorados desde los 80s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 3876,
+        "url": "https://mdblist.com/lists/hdlists/latest-hd-drama-movies-from-1980-to-today",
+        "mediatype": "movie",
+        "author": "hdlists"
+      },
+      "tags": [
+        "Genero",
+        "Drama"
+      ]
+    },
+    {
+      "id": "mdblist.128043",
+      "type": "movie",
+      "name": "Últimos lanzamientos del género Drama",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-drama-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Drama"
+      ]
+    },
+    {
+      "id": "mdblist.55352",
+      "type": "movie",
+      "name": "Los mejores dramas según Letterboxd",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 250,
+        "url": "https://mdblist.com/lists/keithbarber/letterboxd-top-dramas",
+        "mediatype": "movie",
+        "author": "keithbarber"
+      },
+      "tags": [
+        "Genero",
+        "Drama"
+      ]
+    },
+    {
+      "id": "mdblist.128044",
+      "type": "series",
+      "name": "Últimos lanzamientos del género Drama",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-drama-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Drama"
+      ]
+    },
+    {
+      "id": "mdblist.2195",
+      "type": "movie",
+      "name": "Las comedias mejor valoradas desde los 60s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 4236,
+        "url": "https://mdblist.com/lists/hdlists/comedy-movies-2001-2020",
+        "mediatype": "movie",
+        "author": "hdlists"
+      },
+      "tags": [
+        "Genero",
+        "Comedia"
+      ]
+    },
+    {
+      "id": "mdblist.128040",
+      "type": "movie",
+      "name": "Últimos lanzamientos del género de comedia",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-comedy-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Comedia"
+      ]
+    },
+    {
+      "id": "mdblist.128041",
+      "type": "series",
+      "name": "Últimos lanzamientos del género de comedia",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-comedy-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Comedia"
+      ]
+    },
+    {
+      "id": "mdblist.107118",
+      "type": "movie",
+      "name": "Recien estrenados Stand Up de Comedia",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 826,
+        "url": "https://mdblist.com/lists/obtax/latest-stand-up-comedy",
+        "mediatype": "movie",
+        "author": "obtax"
+      },
+      "tags": [
+        "Genero",
+        "Comedia"
+      ]
+    },
+    {
+      "id": "mdblist.101648",
+      "type": "series",
+      "name": "Las más populares para no parar de reir",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/ashed-mdblist04/most-popular-comedy-series",
+        "mediatype": "show",
+        "author": "ashed-mdblist04"
+      },
+      "tags": [
+        "Genero",
+        "Comedia"
+      ]
+    },
+    {
+      "id": "mdblist.99441",
+      "type": "movie",
+      "name": "Nuevos estrenos en el género de suspenso",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 204,
+        "url": "https://mdblist.com/lists/mestreyodarossi/suspense",
+        "mediatype": "movie",
+        "author": "mestreyodarossi"
+      },
+      "tags": [
+        "Genero",
+        "Suspenso"
+      ]
+    },
+    {
+      "id": "mdblist.72524",
+      "type": "movie",
+      "name": "Lo mejor en suspenso de Asia",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 137,
+        "url": "https://mdblist.com/lists/maltown/south-koreanjapanese-suspense",
+        "mediatype": "movie",
+        "author": "maltown"
+      },
+      "tags": [
+        "Genero",
+        "Suspenso"
+      ]
+    },
+    {
+      "id": "mdblist.101636",
+      "type": "movie",
+      "name": "Los mejores estrenos de Suspenso y Thriller",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/ashed-mdblist06/top-recent-suspense-and-thriller-movies",
+        "mediatype": "movie",
+        "author": "ashed-mdblist06"
+      },
+      "tags": [
+        "Genero",
+        "Suspenso"
+      ]
+    },
+    {
+      "id": "mdblist.55542",
+      "type": "movie",
+      "name": "Las mejores 100 de Terror según Letterboxd",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 101,
+        "url": "https://mdblist.com/lists/smccrack/letterboxd-100-best-horror-movies",
+        "mediatype": "movie",
+        "author": "smccrack"
+      },
+      "tags": [
+        "Genero",
+        "Terror"
+      ]
+    },
+    {
+      "id": "mdblist.128045",
+      "type": "movie",
+      "name": "Nuevos estrenos en el género de Terror",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-horror-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Terror"
+      ]
+    },
+    {
+      "id": "mdblist.1983",
+      "type": "movie",
+      "name": "Lo mejor del Terror Coreano/Japones",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 902,
+        "url": "https://mdblist.com/lists/nopeimleaving/japanese-korean-horror",
+        "mediatype": "movie",
+        "author": "nopeimleaving"
+      },
+      "tags": [
+        "Genero",
+        "Terror"
+      ]
+    },
+    {
+      "id": "mdblist.128046",
+      "type": "series",
+      "name": "Nuevos estrenos en el género de Terror",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 383,
+        "url": "https://mdblist.com/lists/snoak/latest-horror-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Terror"
+      ]
+    },
+    {
+      "id": "mdblist.9285",
+      "type": "movie",
+      "name": "Lo mejor en Fantasía de todos los tiempos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 84,
+        "url": "https://mdblist.com/lists/hdlists/best-fantasy-movies-of-all-time",
+        "mediatype": "movie",
+        "author": "hdlists"
+      },
+      "tags": [
+        "Genero",
+        "Fantasía"
+      ]
+    },
+    {
+      "id": "mdblist.55706",
+      "type": "movie",
+      "name": "Recién estrenados en el género de Fantasía",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 1000,
+        "url": "https://mdblist.com/lists/ryankeast/movies-genres-sifi-fantasy-aor0wyz6d3",
+        "mediatype": "movie",
+        "author": "ryankeast"
+      },
+      "tags": [
+        "Genero",
+        "Fantasía"
+      ]
+    },
+    {
+      "id": "mdblist.44060",
+      "type": "series",
+      "name": "Lo mejor en Fantasía de todos los tiempos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 912,
+        "url": "https://mdblist.com/lists/armortitan83/scifi-fantasy",
+        "mediatype": "show",
+        "author": "armortitan83"
+      },
+      "tags": [
+        "Genero",
+        "Fantasía"
+      ]
+    },
+    {
+      "id": "mdblist.128048",
+      "type": "series",
+      "name": "Recién estrenados en el género de Fantasía",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-sci-fi-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Fantasía"
+      ]
+    },
+    {
+      "id": "mdblist.6339",
+      "type": "movie",
+      "name": "Las 250 mejores de Romance de todos los tiempos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 250,
+        "url": "https://mdblist.com/lists/galacticboy/imdb-top-200-romance-movies-1970",
+        "mediatype": "movie",
+        "author": "galacticboy"
+      },
+      "tags": [
+        "Genero",
+        "Romance"
+      ]
+    },
+    {
+      "id": "mdblist.128261",
+      "type": "movie",
+      "name": "Recién estrenados en el género de Romance",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-romance-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Romance"
+      ]
+    },
+    {
+      "id": "mdblist.128262",
+      "type": "movie",
+      "name": "Lo más popular en romance hoy",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/popular-romance-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Romance"
+      ]
+    },
+    {
+      "id": "mdblist.128264",
+      "type": "series",
+      "name": "Recién estrenados en el género de Romance",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-romance-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Romance"
+      ]
+    },
+    {
+      "id": "mdblist.128265",
+      "type": "series",
+      "name": "Lo más popular en romance hoy",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/popular-romance-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Romance"
+      ]
+    },
+    {
+      "id": "mdblist.71758",
+      "type": "movie",
+      "name": "Lo mejor en animación de todos los tiempos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 376,
+        "url": "https://mdblist.com/lists/randy8888/animations-1980-present-ghibli-cn-warner-bros-dreamworksnickelodeonillumination",
+        "mediatype": "movie",
+        "author": "randy8888"
+      },
+      "tags": [
+        "Genero",
+        "Animación"
+      ]
+    },
+    {
+      "id": "mdblist.128039",
+      "type": "movie",
+      "name": "Recién estrenados en el género animado",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-animationanime-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Animación"
+      ]
+    },
+    {
+      "id": "mdblist.103383",
+      "type": "series",
+      "name": "Las mejores en animación de Kyoto",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 26,
+        "url": "https://mdblist.com/lists/xpertplayer123/kyoto-animation-shows",
+        "mediatype": "show",
+        "author": "xpertplayer123"
+      },
+      "tags": [
+        "Genero",
+        "Animación"
+      ]
+    },
+    {
+      "id": "mdblist.2473",
+      "type": "series",
+      "name": "Recién estrenados en el género de Cartoon",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 75,
+        "url": "https://mdblist.com/lists/iamscallywag/latest-animation-cartoons",
+        "mediatype": "show",
+        "author": "iamscallywag"
+      },
+      "tags": [
+        "Genero",
+        "Animación"
+      ]
+    },
+    {
+      "id": "mdblist.84402",
+      "type": "series",
+      "name": "Las mejores en animación para adultos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/tvgeniekodi/top-adult-animation",
+        "mediatype": "show",
+        "author": "tvgeniekodi"
+      },
+      "tags": [
+        "Genero",
+        "Animación"
+      ]
+    },
+    {
+      "id": "mdblist.6551",
+      "type": "movie",
+      "name": "Los mejores musicales de hoy",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 272,
+        "url": "https://mdblist.com/lists/galacticboy/top-musicals",
+        "mediatype": "movie",
+        "author": "galacticboy"
+      },
+      "tags": [
+        "Genero",
+        "Musica & Biopic"
+      ]
+    },
+    {
+      "id": "mdblist.123226",
+      "type": "movie",
+      "name": "Recién estrenados en el género de Biopic",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 3041,
+        "url": "https://mdblist.com/lists/notamongo5/music-new",
+        "mediatype": "movie",
+        "author": "notamongo5"
+      },
+      "tags": [
+        "Genero",
+        "Musica & Biopic"
+      ]
+    },
+    {
+      "id": "mdblist.3188",
+      "type": "movie",
+      "name": "Lo mejor en documentales musicales",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/rjchignell/music-documentaries",
+        "mediatype": "movie",
+        "author": "rjchignell"
+      },
+      "tags": [
+        "Genero",
+        "Musica & Biopic"
+      ]
+    },
+    {
+      "id": "mdblist.6123",
+      "type": "movie",
+      "name": "Lo más popular en Musicales infantiles para niños",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 491,
+        "url": "https://mdblist.com/lists/renatabplus3/kids-musicals-dynamic",
+        "mediatype": "movie",
+        "author": "renatabplus3"
+      },
+      "tags": [
+        "Genero",
+        "Musica & Biopic"
+      ]
+    },
+    {
+      "id": "mdblist.128027",
+      "type": "movie",
+      "name": "Recién estrenados en el género de Documentales",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/latest-documentary-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Documentales"
+      ]
+    },
+    {
+      "id": "mdblist.78210",
+      "type": "movie",
+      "name": "Los mejors documentales basados en crimenes verdaderos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 63,
+        "url": "https://mdblist.com/lists/an-kah/best-true-crime-documentaries",
+        "mediatype": "movie",
+        "author": "an-kah"
+      },
+      "tags": [
+        "Genero",
+        "Documentales"
+      ]
+    },
+    {
+      "id": "mdblist.128028",
+      "type": "series",
+      "name": "Recién estrenados en el género de Documentales",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/snoak/latest-documentary-tv-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Genero",
+        "Documentales"
+      ]
+    },
+    {
+      "id": "mdblist.100477",
+      "type": "series",
+      "name": "Documentales basados en la Ciencia y Naturaleza",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 159,
+        "url": "https://mdblist.com/lists/killjester/science-documentaries-l73dro1jbh",
+        "mediatype": "show",
+        "author": "killjester"
+      },
+      "tags": [
+        "Genero",
+        "Documentales"
+      ]
+    },
+    {
+      "id": "mdblist.pycon.history-documentaries",
+      "type": "all",
+      "name": "Los mejores documentales de la Historia contada",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sourceUrl": "https://api.mdblist.com/lists/pycon/history-documentaries/items",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/pycon/history-documentaries",
+        "mediatype": "mixed",
+        "author": "pycon"
+      },
+      "displayType": "all",
+      "tags": [
+        "Genero",
+        "Documentales"
+      ]
+    },
+    {
+      "id": "mdblist.157933",
+      "type": "movie",
+      "name": "Lo mejor en documentales Deportivos/Deportistas",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 794,
+        "url": "https://mdblist.com/lists/billryan/sports-documentaries",
+        "mediatype": "movie",
+        "author": "billryan"
+      },
+      "tags": [
+        "Genero",
+        "Documentales"
+      ]
+    },
+    {
+      "id": "mdblist.13029",
+      "type": "movie",
+      "name": "Las mejores del Oeste del año",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 277,
+        "url": "https://mdblist.com/lists/royceb/western-new",
+        "mediatype": "movie",
+        "author": "royceb"
+      },
+      "tags": [
+        "Comedia",
+        "Oeste"
+      ]
+    },
+    {
+      "id": "mdblist.36743",
+      "type": "movie",
+      "name": "Los mejores Clásicos del Oste",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 398,
+        "url": "https://mdblist.com/lists/pedrolami/classic-westerns",
+        "mediatype": "movie",
+        "author": "pedrolami"
+      },
+      "tags": [
+        "Comedia",
+        "Oeste"
+      ]
+    },
+    {
+      "id": "mdblist.67777",
+      "type": "series",
+      "name": "Los mejores Clásicos del Oste",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 162,
+        "url": "https://mdblist.com/lists/reptauros/classic-western-series",
+        "mediatype": "show",
+        "author": "reptauros"
+      },
+      "tags": [
+        "Comedia",
+        "Oeste"
+      ]
+    },
+    {
+      "id": "mdblist.50268",
+      "type": "movie",
+      "name": "Lo mjeor de Spaghetti del Oste",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 943,
+        "url": "https://mdblist.com/lists/felixxx999/spaghetti-westerns",
+        "mediatype": "movie",
+        "author": "felixxx999"
+      },
+      "tags": [
+        "Comedia",
+        "Oeste"
+      ]
+    },
+    {
+      "id": "mdblist.125049",
+      "type": "movie",
+      "name": "Lo mejor del Crimen & Mafia desde 10s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 399,
+        "url": "https://mdblist.com/lists/buubuu99/best-crimemafia-2010-present",
+        "mediatype": "movie",
+        "author": "buubuu99"
+      },
+      "tags": [
+        "Genero",
+        "Mafia"
+      ]
+    },
+    {
+      "id": "mdblist.163377",
+      "type": "series",
+      "name": "Lo mejor en Gangster & Mafiosos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 103,
+        "url": "https://mdblist.com/lists/buubuu99/gangster-mafia-tv-shows",
+        "mediatype": "show",
+        "author": "buubuu99"
+      },
+      "tags": [
+        "Genero",
+        "Mafia"
+      ]
+    },
+    {
+      "id": "mdblist.123193",
+      "type": "movie",
+      "name": "Recien estrenado en Crimen Organizado",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 97,
+        "url": "https://mdblist.com/lists/philosophyandrew/ai-mafia-and-organized-crime",
+        "author": "philosophyandrew"
+      },
+      "tags": [
+        "Genero",
+        "Mafia"
+      ]
+    },
+    {
+      "id": "mdblist.5771",
+      "type": "movie",
+      "name": "Últimos lanzamientos del cine Bollywood",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 300,
+        "url": "https://mdblist.com/lists/apollocat/latest-bollywood-releases",
+        "mediatype": "movie",
+        "author": "apollocat"
+      },
+      "tags": [
+        "Genero",
+        "Bollywood"
+      ]
+    },
+    {
+      "id": "mdblist.76001",
+      "type": "movie",
+      "name": "Las 100 mejores de Bollywood este año",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/papatundecz/bollywood-movies",
+        "mediatype": "movie",
+        "author": "papatundecz"
+      },
+      "tags": [
+        "Genero",
+        "Bollywood"
+      ]
+    },
+    {
+      "id": "mdblist.71876",
+      "type": "movie",
+      "name": "Lo mejor del cine Bollywood en Comedia",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 261,
+        "url": "https://mdblist.com/lists/sakar-pdl-gmail-com/my-bollywood-comedy",
+        "mediatype": "movie",
+        "author": "sakar-pdl-gmail-com"
+      },
+      "tags": [
+        "Genero",
+        "Bollywood"
+      ]
+    },
+    {
+      "id": "mdblist.89471",
+      "type": "series",
+      "name": "Últimos lanzamientos de la TV Bollywood",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/a13b10/new-hindi-series-xqaank7t4m",
+        "mediatype": "show",
+        "author": "a13b10"
+      },
+      "tags": [
+        "Genero",
+        "Bollywood"
+      ]
+    },
+    {
+      "id": "mdblist.108245",
+      "type": "movie",
+      "name": "Catálago de Argentina",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 1817,
+        "url": "https://mdblist.com/lists/isaymarty/peliculas-argentinas",
+        "mediatype": "movie",
+        "author": "isaymarty"
+      },
+      "tags": [
+        "Países",
+        "Argentina"
+      ]
+    },
+    {
+      "id": "mdblist.64335",
+      "type": "series",
+      "name": "Catálago de Argentina",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 323,
+        "url": "https://mdblist.com/lists/mxtrakttv/argentina-series",
+        "mediatype": "show",
+        "author": "mxtrakttv"
+      },
+      "tags": [
+        "Países",
+        "Argentina"
+      ]
+    },
+    {
+      "id": "mdblist.107460",
+      "type": "movie",
+      "name": "Catálago de Mexico",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 77,
+        "url": "https://mdblist.com/lists/mstretton/mexico-movies-1995-2025-i8a6p69z8v",
+        "mediatype": "movie",
+        "author": "mstretton"
+      },
+      "tags": [
+        "Países",
+        "Mexico"
+      ]
+    },
+    {
+      "id": "mdblist.64638",
+      "type": "series",
+      "name": "Catálago de Mexico",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 420,
+        "url": "https://mdblist.com/lists/mxtrakttv/mexico-series",
+        "mediatype": "show",
+        "author": "mxtrakttv"
+      },
+      "tags": [
+        "Países",
+        "Mexico"
+      ]
+    },
+    {
+      "id": "mdblist.192500",
+      "type": "movie",
+      "name": "Catálago de Chile",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 2317,
+        "url": "https://mdblist.com/lists/kronix700-8770ed/peliculas-chilenas",
+        "mediatype": "movie",
+        "author": "kronix700-8770ed"
+      },
+      "tags": [
+        "Países",
+        "Chile"
+      ]
+    },
+    {
+      "id": "mdblist.64633",
+      "type": "movie",
+      "name": "Catálago de Brasil",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 2664,
+        "url": "https://mdblist.com/lists/mxtrakttv/brasil-movies",
+        "mediatype": "movie",
+        "author": "mxtrakttv"
+      },
+      "tags": [
+        "Países",
+        "Brasil"
+      ]
+    },
+    {
+      "id": "mdblist.166410",
+      "type": "series",
+      "name": "Catálago de Brasil",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 490,
+        "url": "https://mdblist.com/lists/ageucarvalhocardoso/série-brasil",
+        "mediatype": "show",
+        "author": "ageucarvalhocardoso"
+      },
+      "tags": [
+        "Países",
+        "Brasil"
+      ]
+    },
+    {
+      "id": "mdblist.175029",
+      "type": "series",
+      "name": "Novelas de Brasil",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 220,
+        "url": "https://mdblist.com/lists/fpragana/novelas-brasileiras",
+        "mediatype": "show",
+        "author": "fpragana"
+      },
+      "tags": [
+        "Países",
+        "Brasil"
+      ]
+    },
+    {
+      "id": "mdblist.110403",
+      "type": "movie",
+      "name": "Catálago de España",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/herterjohn/spain",
+        "mediatype": "movie",
+        "author": "herterjohn"
+      },
+      "tags": [
+        "Países",
+        "España"
+      ]
+    },
+    {
+      "id": "mdblist.162083",
+      "type": "series",
+      "name": "Catálago de España",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 139,
+        "url": "https://mdblist.com/lists/ashleyjgb/spain-shows",
+        "mediatype": "show",
+        "author": "ashleyjgb"
+      },
+      "tags": [
+        "Países",
+        "España"
+      ]
+    },
+    {
+      "id": "tmdb.discover.movie.cat_lago_de_per.msxxgraw",
+      "type": "movie",
+      "name": "Catálago de Perú",
+      "enabled": true,
+      "showInHome": false,
+      "source": "tmdb",
+      "cacheTTL": 86400,
+      "displayType": "movie",
+      "metadata": {
+        "discover": {
+          "version": 2,
+          "source": "tmdb",
+          "mediaType": "movie",
+          "params": {
+            "sort_by": "popularity.desc",
+            "include_adult": true,
+            "with_original_language": "es",
+            "with_origin_country": "PE",
+            "watch_region": "PE",
+            "with_watch_providers": "119|350|3|538|531|167|457|339|467|11|8|337|300|1899|2|2285|2330|701|190|677|309|2478|692|2555|475|2603|1771|551|2620|546|2623|554|283|2685|569|567|559|444|315|2565|2302|10|2077|1875",
+            "with_watch_monetization_types": "flatrate|free|ads|rent|buy",
+            "region": "PE"
+          },
+          "formState": {
+            "catalogName": "Catálago de Perú",
+            "discoverSource": "tmdb",
+            "sortBy": "popularity.desc",
+            "cacheTTL": 86400,
+            "catalogType": "movie",
+            "includeGenres": [],
+            "excludeGenres": [],
+            "genreJoinMode": "and",
+            "originalLanguage": "es",
+            "originCountry": "PE",
+            "certificationCountry": "PE",
+            "certificationValue": "",
+            "certificationMode": "exact",
+            "includeAdult": true,
+            "releasedOnly": false,
+            "tmdbTvStatuses": [],
+            "tmdbMovieReleaseTypes": [],
+            "tmdbTvTypes": [],
+            "selectedPeople": [],
+            "peopleJoinMode": "or",
+            "withCompanies": [],
+            "withoutCompanies": [],
+            "companyJoinMode": "or",
+            "withNetworks": [],
+            "withKeywords": [],
+            "withoutKeywords": [],
+            "keywordJoinMode": "or",
+            "watchRegion": "PE",
+            "watchProviders": [
+              {
+                "id": 119,
+                "label": "Amazon Prime Video"
+              },
+              {
+                "id": 350,
+                "label": "Apple TV"
+              },
+              {
+                "id": 3,
+                "label": "Google Play Movies"
+              },
+              {
+                "id": 538,
+                "label": "Plex"
+              },
+              {
+                "id": 531,
+                "label": "Paramount Plus"
+              },
+              {
+                "id": 167,
+                "label": "Claro video"
+              },
+              {
+                "id": 457,
+                "label": "VIX "
+              },
+              {
+                "id": 339,
+                "label": "MovistarTV"
+              },
+              {
+                "id": 467,
+                "label": "DIRECTV GO"
+              },
+              {
+                "id": 11,
+                "label": "MUBI"
+              },
+              {
+                "id": 8,
+                "label": "Netflix"
+              },
+              {
+                "id": 337,
+                "label": "Disney Plus"
+              },
+              {
+                "id": 300,
+                "label": "Pluto TV"
+              },
+              {
+                "id": 1899,
+                "label": "HBO Max"
+              },
+              {
+                "id": 2,
+                "label": "Apple TV Store"
+              },
+              {
+                "id": 2285,
+                "label": "JustWatch TV"
+              },
+              {
+                "id": 2330,
+                "label": "Jolt Film"
+              },
+              {
+                "id": 701,
+                "label": "FilmBox+"
+              },
+              {
+                "id": 190,
+                "label": "Curiosity Stream"
+              },
+              {
+                "id": 677,
+                "label": "Eventive"
+              },
+              {
+                "id": 309,
+                "label": "Sun Nxt"
+              },
+              {
+                "id": 2478,
+                "label": "FOUND TV"
+              },
+              {
+                "id": 692,
+                "label": "Cultpix"
+              },
+              {
+                "id": 2555,
+                "label": "Bloodstream"
+              },
+              {
+                "id": 475,
+                "label": "DOCSVILLE"
+              },
+              {
+                "id": 2603,
+                "label": "KableOne"
+              },
+              {
+                "id": 1771,
+                "label": "Takflix"
+              },
+              {
+                "id": 551,
+                "label": "Magellan TV"
+              },
+              {
+                "id": 2620,
+                "label": "CaixaForum+"
+              },
+              {
+                "id": 546,
+                "label": "WOW Presents Plus"
+              },
+              {
+                "id": 2623,
+                "label": "Artiflix"
+              },
+              {
+                "id": 554,
+                "label": "BroadwayHD"
+              },
+              {
+                "id": 283,
+                "label": "Crunchyroll"
+              },
+              {
+                "id": 2685,
+                "label": "Artify"
+              },
+              {
+                "id": 569,
+                "label": "DocAlliance Films"
+              },
+              {
+                "id": 567,
+                "label": "True Story"
+              },
+              {
+                "id": 559,
+                "label": "Filmzie"
+              },
+              {
+                "id": 444,
+                "label": "Dekkoo"
+              },
+              {
+                "id": 315,
+                "label": "Hoichoi"
+              },
+              {
+                "id": 2565,
+                "label": "MovieMe"
+              },
+              {
+                "id": 2302,
+                "label": "Mercado Play"
+              },
+              {
+                "id": 10,
+                "label": "Amazon Video"
+              },
+              {
+                "id": 2077,
+                "label": "Plex Channel"
+              },
+              {
+                "id": 1875,
+                "label": "Runtime"
+              }
+            ],
+            "providerJoinMode": "or",
+            "voteAverageRange": [
+              0,
+              10
+            ],
+            "voteCountMin": 0,
+            "runtimeRange": [
+              0,
+              400
+            ],
+            "primaryReleaseFrom": "",
+            "primaryReleaseTo": "",
+            "movieDatePreset": "clear",
+            "firstAirFrom": "",
+            "firstAirTo": "",
+            "seriesDatePreset": "clear",
+            "airDateFrom": "",
+            "airDateTo": "",
+            "airDatePreset": "clear",
+            "releaseRegion": "PE"
+          }
+        },
+        "description": "TMDB Discover (movie)",
+        "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=true&with_original_language=es&with_origin_country=PE&watch_region=PE&with_watch_providers=119%7C350%7C3%7C538%7C531%7C167%7C457%7C339%7C467%7C11%7C8%7C337%7C300%7C1899%7C2%7C2285%7C2330%7C701%7C190%7C677%7C309%7C2478%7C692%7C2555%7C475%7C2603%7C1771%7C551%7C2620%7C546%7C2623%7C554%7C283%7C2685%7C569%7C567%7C559%7C444%7C315%7C2565%7C2302%7C10%7C2077%7C1875&with_watch_monetization_types=flatrate%7Cfree%7Cads%7Crent%7Cbuy&region=PE"
+      },
+      "tags": [
+        "Países",
+        "Perú"
+      ]
+    },
+    {
+      "id": "tmdb.discover.movie.cat_lago_de_per_copy.msxxh6g6",
+      "type": "series",
+      "name": "Catálago de Perú",
+      "enabled": true,
+      "showInHome": false,
+      "source": "tmdb",
+      "cacheTTL": 86400,
+      "displayType": "series",
+      "metadata": {
+        "discover": {
+          "version": 2,
+          "source": "tmdb",
+          "mediaType": "tv",
+          "params": {
+            "sort_by": "popularity.desc",
+            "include_adult": true,
+            "with_original_language": "es",
+            "with_origin_country": "PE",
+            "watch_region": "PE",
+            "with_watch_providers": "119|350|3|538|531|167|457|339|467|11|8|337|300|1899|2|2285|2330|701|190|677|309|2478|692|2555|475|2603|1771|551|2620|546|2623|554|283|2685|569|567|559|444|315|2565|2302|10|2077|1875",
+            "with_watch_monetization_types": "flatrate|free|ads|rent|buy"
+          },
+          "formState": {
+            "catalogName": "Catálago de Perú",
+            "discoverSource": "tmdb",
+            "sortBy": "popularity.desc",
+            "cacheTTL": 86400,
+            "catalogType": "series",
+            "includeGenres": [],
+            "excludeGenres": [],
+            "genreJoinMode": "and",
+            "originalLanguage": "es",
+            "originCountry": "PE",
+            "certificationCountry": "PE",
+            "certificationValue": "",
+            "certificationMode": "exact",
+            "includeAdult": true,
+            "releasedOnly": false,
+            "tmdbTvStatuses": [],
+            "tmdbMovieReleaseTypes": [],
+            "tmdbTvTypes": [],
+            "selectedPeople": [],
+            "peopleJoinMode": "or",
+            "withCompanies": [],
+            "withoutCompanies": [],
+            "companyJoinMode": "or",
+            "withNetworks": [],
+            "withKeywords": [],
+            "withoutKeywords": [],
+            "keywordJoinMode": "or",
+            "watchRegion": "PE",
+            "watchProviders": [
+              {
+                "id": 119,
+                "label": "Amazon Prime Video"
+              },
+              {
+                "id": 350,
+                "label": "Apple TV"
+              },
+              {
+                "id": 3,
+                "label": "Google Play Movies"
+              },
+              {
+                "id": 538,
+                "label": "Plex"
+              },
+              {
+                "id": 531,
+                "label": "Paramount Plus"
+              },
+              {
+                "id": 167,
+                "label": "Claro video"
+              },
+              {
+                "id": 457,
+                "label": "VIX "
+              },
+              {
+                "id": 339,
+                "label": "MovistarTV"
+              },
+              {
+                "id": 467,
+                "label": "DIRECTV GO"
+              },
+              {
+                "id": 11,
+                "label": "MUBI"
+              },
+              {
+                "id": 8,
+                "label": "Netflix"
+              },
+              {
+                "id": 337,
+                "label": "Disney Plus"
+              },
+              {
+                "id": 300,
+                "label": "Pluto TV"
+              },
+              {
+                "id": 1899,
+                "label": "HBO Max"
+              },
+              {
+                "id": 2,
+                "label": "Apple TV Store"
+              },
+              {
+                "id": 2285,
+                "label": "JustWatch TV"
+              },
+              {
+                "id": 2330,
+                "label": "Jolt Film"
+              },
+              {
+                "id": 701,
+                "label": "FilmBox+"
+              },
+              {
+                "id": 190,
+                "label": "Curiosity Stream"
+              },
+              {
+                "id": 677,
+                "label": "Eventive"
+              },
+              {
+                "id": 309,
+                "label": "Sun Nxt"
+              },
+              {
+                "id": 2478,
+                "label": "FOUND TV"
+              },
+              {
+                "id": 692,
+                "label": "Cultpix"
+              },
+              {
+                "id": 2555,
+                "label": "Bloodstream"
+              },
+              {
+                "id": 475,
+                "label": "DOCSVILLE"
+              },
+              {
+                "id": 2603,
+                "label": "KableOne"
+              },
+              {
+                "id": 1771,
+                "label": "Takflix"
+              },
+              {
+                "id": 551,
+                "label": "Magellan TV"
+              },
+              {
+                "id": 2620,
+                "label": "CaixaForum+"
+              },
+              {
+                "id": 546,
+                "label": "WOW Presents Plus"
+              },
+              {
+                "id": 2623,
+                "label": "Artiflix"
+              },
+              {
+                "id": 554,
+                "label": "BroadwayHD"
+              },
+              {
+                "id": 283,
+                "label": "Crunchyroll"
+              },
+              {
+                "id": 2685,
+                "label": "Artify"
+              },
+              {
+                "id": 569,
+                "label": "DocAlliance Films"
+              },
+              {
+                "id": 567,
+                "label": "True Story"
+              },
+              {
+                "id": 559,
+                "label": "Filmzie"
+              },
+              {
+                "id": 444,
+                "label": "Dekkoo"
+              },
+              {
+                "id": 315,
+                "label": "Hoichoi"
+              },
+              {
+                "id": 2565,
+                "label": "MovieMe"
+              },
+              {
+                "id": 2302,
+                "label": "Mercado Play"
+              },
+              {
+                "id": 10,
+                "label": "Amazon Video"
+              },
+              {
+                "id": 2077,
+                "label": "Plex Channel"
+              },
+              {
+                "id": 1875,
+                "label": "Runtime"
+              }
+            ],
+            "providerJoinMode": "or",
+            "voteAverageRange": [
+              0,
+              10
+            ],
+            "voteCountMin": 0,
+            "runtimeRange": [
+              0,
+              400
+            ],
+            "primaryReleaseFrom": "",
+            "primaryReleaseTo": "",
+            "movieDatePreset": "clear",
+            "firstAirFrom": "",
+            "firstAirTo": "",
+            "seriesDatePreset": "clear",
+            "airDateFrom": "",
+            "airDateTo": "",
+            "airDatePreset": "clear",
+            "releaseRegion": "PE"
+          }
+        },
+        "description": "TMDB Discover (tv)",
+        "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=true&with_original_language=es&with_origin_country=PE&watch_region=PE&with_watch_providers=119%7C350%7C3%7C538%7C531%7C167%7C457%7C339%7C467%7C11%7C8%7C337%7C300%7C1899%7C2%7C2285%7C2330%7C701%7C190%7C677%7C309%7C2478%7C692%7C2555%7C475%7C2603%7C1771%7C551%7C2620%7C546%7C2623%7C554%7C283%7C2685%7C569%7C567%7C559%7C444%7C315%7C2565%7C2302%7C10%7C2077%7C1875&with_watch_monetization_types=flatrate%7Cfree%7Cads%7Crent%7Cbuy"
+      },
+      "tags": [
+        "Países",
+        "Perú"
+      ]
+    },
+    {
+      "id": "mdblist.46500",
+      "type": "movie",
+      "name": "Colección de Los Juegos del Hambre",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 5,
+        "url": "https://mdblist.com/lists/briandnj/hunter-games",
+        "author": "briandnj"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.102983",
+      "type": "movie",
+      "name": "Colección de Avatar",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 5,
+        "url": "https://mdblist.com/lists/thebirdod/avatar-collection",
+        "mediatype": "movie",
+        "author": "thebirdod"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.159948",
+      "type": "movie",
+      "name": "Colección de Destino Final",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 7,
+        "url": "https://mdblist.com/lists/nobnobz/collection-final-destination",
+        "mediatype": "movie",
+        "author": "nobnobz"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.110743",
+      "type": "movie",
+      "name": "Colección de Shrek",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 6,
+        "url": "https://mdblist.com/lists/tobiaslundin/hirokazu-kore-eda",
+        "mediatype": "movie",
+        "author": "tobiaslundin"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.59647",
+      "type": "movie",
+      "name": "Colección de Scary Movie",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 6,
+        "url": "https://mdblist.com/lists/wheezer0610/scary-movie-collection",
+        "mediatype": "movie",
+        "author": "wheezer0610"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.102982",
+      "type": "movie",
+      "name": "Colección de Jurassic Park",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 8,
+        "url": "https://mdblist.com/lists/thebirdod/jurassic-park-collection",
+        "mediatype": "movie",
+        "author": "thebirdod"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.102972",
+      "type": "movie",
+      "name": "Colección de Harry Potter",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 11,
+        "url": "https://mdblist.com/lists/thebirdod/harry-potter-collection",
+        "mediatype": "movie",
+        "author": "thebirdod"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.59787",
+      "type": "movie",
+      "name": "Colección del Planeta de los Simios (Original)",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 5,
+        "url": "https://mdblist.com/lists/wheezer0610/planet-of-the-apes-original-collection",
+        "mediatype": "movie",
+        "author": "wheezer0610"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.59786",
+      "type": "movie",
+      "name": "Colección del Planeta de los Simios (Reboot)",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 4,
+        "url": "https://mdblist.com/lists/wheezer0610/planet-of-the-apes-reboot",
+        "mediatype": "movie",
+        "author": "wheezer0610"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.101843",
+      "type": "movie",
+      "name": "Colección del Universo del Conjuro",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 10,
+        "url": "https://mdblist.com/lists/exoduso/the-conjuring-universe-4i5i1p4qag",
+        "mediatype": "movie",
+        "author": "exoduso"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.141213",
+      "type": "movie",
+      "name": "Colección de Dragon Ball",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 25,
+        "url": "https://mdblist.com/lists/tresevan/dragon-ball-movies",
+        "mediatype": "movie",
+        "author": "tresevan"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.105761",
+      "type": "movie",
+      "name": "El universo de John Wick",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 6,
+        "url": "https://mdblist.com/lists/tobiaslundin/wick",
+        "mediatype": "movie",
+        "author": "tobiaslundin"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.162932",
+      "type": "movie",
+      "name": "El universo de Spiderman",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 10,
+        "url": "https://mdblist.com/lists/faheem77/spiderman",
+        "mediatype": "movie",
+        "author": "faheem77"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.11227",
+      "type": "movie",
+      "name": "Colección de Saw - El Juego del Miedo",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 10,
+        "url": "https://mdblist.com/lists/magicnorris/saw-collection",
+        "mediatype": "movie",
+        "author": "magicnorris"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.8682",
+      "type": "movie",
+      "name": "Colección de Transformers",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 10,
+        "url": "https://mdblist.com/lists/michael0deon/transformers-all",
+        "mediatype": "movie",
+        "author": "michael0deon"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.59781",
+      "type": "movie",
+      "name": "Colección de Toy Story",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 5,
+        "url": "https://mdblist.com/lists/wheezer0610/toy-story",
+        "mediatype": "movie",
+        "author": "wheezer0610"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.150268",
+      "type": "movie",
+      "name": "Universo de Los Vengadores",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 6,
+        "url": "https://mdblist.com/lists/zaleski.bm/avengers-collection",
+        "mediatype": "movie",
+        "author": "zaleski.bm"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.139600",
+      "type": "movie",
+      "name": "Trilogía de El Señor de los Anillos",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 3,
+        "url": "https://mdblist.com/lists/elijahchondropoulos/the-lord-of-the-rings-mupqx2ol1z",
+        "mediatype": "movie",
+        "author": "elijahchondropoulos"
+      },
+      "tags": [
+        "Saga de Películas"
+      ]
+    },
+    {
+      "id": "mdblist.12251",
+      "type": "movie",
+      "name": "Las mejor valoradas de los años 60s según IMDB",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 99,
+        "url": "https://mdblist.com/lists/pilgrimhk/movies-60s-top-rated-imdb-75-and-votes-10k",
+        "mediatype": "movie",
+        "author": "pilgrimhk"
+      },
+      "tags": [
+        "Décadas",
+        "1960s"
+      ]
+    },
+    {
+      "id": "mdblist.144321",
+      "type": "movie",
+      "name": "Las más populares de los años 60s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 118,
+        "url": "https://mdblist.com/lists/snoak/popular-1960s-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Décadas",
+        "1960s"
+      ]
+    },
+    {
+      "id": "mdblist.25246",
+      "type": "series",
+      "name": "Los mejores Ánimes/Caricaturas de los años 60s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 64,
+        "url": "https://mdblist.com/lists/pheerlessliter/anime-1960s",
+        "mediatype": "show",
+        "author": "pheerlessliter"
+      },
+      "tags": [
+        "Décadas",
+        "1960s"
+      ]
+    },
+    {
+      "id": "mdblist.150211",
+      "type": "series",
+      "name": "Las mejores Sitcoms de los años 60s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 64,
+        "url": "https://mdblist.com/lists/uff/sitcom-60s",
+        "mediatype": "show",
+        "author": "uff"
+      },
+      "tags": [
+        "Décadas",
+        "1960s"
+      ]
+    },
+    {
+      "id": "mdblist.127962",
+      "type": "movie",
+      "name": "Las más populares de los años 70s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 160,
+        "url": "https://mdblist.com/lists/snoak/popular-1970s-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Décadas",
+        "1970s"
+      ]
+    },
+    {
+      "id": "mdblist.12250",
+      "type": "movie",
+      "name": "Las mejor valoradas de los años 70s según IMDB",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 93,
+        "url": "https://mdblist.com/lists/pilgrimhk/movies-70s-top-rated-imdb-75-and-votes-10k",
+        "mediatype": "movie",
+        "author": "pilgrimhk"
+      },
+      "tags": [
+        "Décadas",
+        "1970s"
+      ]
+    },
+    {
+      "id": "mdblist.55700",
+      "type": "series",
+      "name": "Las mejores Sitcoms de los años 70s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 202,
+        "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-1970s-gspag9q78u",
+        "mediatype": "show",
+        "author": "ryankeast"
+      },
+      "tags": [
+        "Décadas",
+        "1970s"
+      ]
+    },
+    {
+      "id": "mdblist.106770",
+      "type": "series",
+      "name": "Los mejores Ánimes/Caricaturas de los años 70s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/jarvis-15299542/best-of-70s-myanimelist",
+        "mediatype": "show",
+        "author": "jarvis-15299542"
+      },
+      "tags": [
+        "Décadas",
+        "1970s"
+      ]
+    },
+    {
+      "id": "mdblist.91301",
+      "type": "movie",
+      "name": "Las más populares de los años 80s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 220,
+        "url": "https://mdblist.com/lists/snoak/top-1980s-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Décadas",
+        "1980s"
+      ]
+    },
+    {
+      "id": "mdblist.3925",
+      "type": "movie",
+      "name": "Las mejor valoradas de los años 80s según RottenTomatoes",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 140,
+        "url": "https://mdblist.com/lists/hdlists/rottentomatoes-com-s-best-of-the-80s",
+        "mediatype": "movie",
+        "author": "hdlists"
+      },
+      "tags": [
+        "Décadas",
+        "1980s"
+      ]
+    },
+    {
+      "id": "mdblist.46672",
+      "type": "movie",
+      "name": "Las Eróticas más populares de los años 80s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 250,
+        "url": "https://mdblist.com/lists/traktorofuserness/80s-erotic-100",
+        "mediatype": "movie",
+        "author": "traktorofuserness"
+      },
+      "tags": [
+        "Décadas",
+        "1980s"
+      ]
+    },
+    {
+      "id": "mdblist.107753",
+      "type": "series",
+      "name": "Los mejores Ánimes/Caricaturas de los años 80s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/carlocgc/80s-anime",
+        "mediatype": "show",
+        "author": "carlocgc"
+      },
+      "tags": [
+        "Décadas",
+        "1980s"
+      ]
+    },
+    {
+      "id": "mdblist.55699",
+      "type": "series",
+      "name": "Las mejores Sitcoms de los años 80s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 353,
+        "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-1980s-udm1n22fgu",
+        "mediatype": "show",
+        "author": "ryankeast"
+      },
+      "tags": [
+        "Décadas",
+        "1980s"
+      ]
+    },
+    {
+      "id": "mdblist.91300",
+      "type": "movie",
+      "name": "Las más populares de los años 90s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 314,
+        "url": "https://mdblist.com/lists/snoak/top-1990s-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Décadas",
+        "1990s"
+      ]
+    },
+    {
+      "id": "mdblist.3924",
+      "type": "movie",
+      "name": "Las mejor valoradas de los años 90s según RottenTomatoes",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 140,
+        "url": "https://mdblist.com/lists/hdlists/rottentomatoes-com-s-best-of-the-90s",
+        "mediatype": "movie",
+        "author": "hdlists"
+      },
+      "tags": [
+        "Décadas",
+        "1990s"
+      ]
+    },
+    {
+      "id": "mdblist.50650",
+      "type": "series",
+      "name": "Los mejores Caricaturas de los años 90s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 2882,
+        "url": "https://mdblist.com/lists/yowmamasita/90s-cartoons",
+        "mediatype": "show",
+        "author": "yowmamasita"
+      },
+      "tags": [
+        "Décadas",
+        "1990s"
+      ]
+    },
+    {
+      "id": "mdblist.55698",
+      "type": "series",
+      "name": "Las mejores Sitcoms de los años 90s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 662,
+        "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-1990s-wk2af5s2c0",
+        "mediatype": "show",
+        "author": "ryankeast"
+      },
+      "tags": [
+        "Décadas",
+        "1990s"
+      ]
+    },
+    {
+      "id": "mdblist.89657",
+      "type": "series",
+      "name": "Los ánimes mejor valoradas de los años 90s según MAL",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 158,
+        "url": "https://mdblist.com/lists/rasenringu/1990s-animes-6-mal-180-to-2k-mins",
+        "mediatype": "show",
+        "author": "rasenringu"
+      },
+      "tags": [
+        "Décadas",
+        "1990s"
+      ]
+    },
+    {
+      "id": "mdblist.91302",
+      "type": "movie",
+      "name": "Las más populares de los años 2000s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 417,
+        "url": "https://mdblist.com/lists/snoak/top-2000s-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Décadas",
+        "2000s"
+      ]
+    },
+    {
+      "id": "mdblist.66065",
+      "type": "series",
+      "name": "Los ánimes mejor valoradas de los años 2000s según MAL",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 715,
+        "url": "https://mdblist.com/lists/rasenringu/2000s-animes-180-to-2k-mins",
+        "mediatype": "show",
+        "author": "rasenringu"
+      },
+      "tags": [
+        "Décadas",
+        "2000s"
+      ]
+    },
+    {
+      "id": "mdblist.12246",
+      "type": "movie",
+      "name": "Las mejor valoradas de los años 2000s según IMDB",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 107,
+        "url": "https://mdblist.com/lists/pilgrimhk/movies-00s-top-rated-rt-77-imdb-77-and-votes-15k",
+        "mediatype": "movie",
+        "author": "pilgrimhk"
+      },
+      "tags": [
+        "Décadas",
+        "2000s"
+      ]
+    },
+    {
+      "id": "mdblist.135254",
+      "type": "series",
+      "name": "Las mejores Sitcoms Completas de los años 2000s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 172,
+        "url": "https://mdblist.com/lists/isaac.benharush/completed-shows-2000s",
+        "mediatype": "show",
+        "author": "isaac.benharush"
+      },
+      "tags": [
+        "Décadas",
+        "2000s"
+      ]
+    },
+    {
+      "id": "mdblist.91303",
+      "type": "movie",
+      "name": "Las más populares de los años 2010s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 376,
+        "url": "https://mdblist.com/lists/snoak/top-2010s-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Décadas",
+        "2010s"
+      ]
+    },
+    {
+      "id": "mdblist.12247",
+      "type": "movie",
+      "name": "Las mejor valoradas de los años 2010s según IMDB",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 153,
+        "url": "https://mdblist.com/lists/pilgrimhk/movies-10s-top-rated-rt-77-imdb-77-and-votes-15k",
+        "mediatype": "movie",
+        "author": "pilgrimhk"
+      },
+      "tags": [
+        "Décadas",
+        "2010s"
+      ]
+    },
+    {
+      "id": "mdblist.66070",
+      "type": "series",
+      "name": "Los ánimes mejor valoradas de los años 2010s según MAL",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 889,
+        "url": "https://mdblist.com/lists/rasenringu/2010s-animes-6-mal-180-to-2k-mins",
+        "mediatype": "show",
+        "author": "rasenringu"
+      },
+      "tags": [
+        "Décadas",
+        "2010s"
+      ]
+    },
+    {
+      "id": "mdblist.55696",
+      "type": "series",
+      "name": "Las mejores Sitcoms Completas de los años 2010s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 1000,
+        "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-2010s-p3b49wwmux",
+        "mediatype": "show",
+        "author": "ryankeast"
+      },
+      "tags": [
+        "Décadas",
+        "2010s"
+      ]
+    },
+    {
+      "id": "mdblist.91304",
+      "type": "movie",
+      "name": "Las más populares de los años 2020s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 185,
+        "url": "https://mdblist.com/lists/snoak/top-2020s-movies",
+        "mediatype": "movie",
+        "author": "snoak"
+      },
+      "tags": [
+        "Décadas",
+        "2020s"
+      ]
+    },
+    {
+      "id": "mdblist.12253",
+      "type": "movie",
+      "name": "Las mejor valoradas de los años 2020s según IMDB",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 113,
+        "url": "https://mdblist.com/lists/pilgrimhk/movies-10s-top-rated-rt-75-imdb-75-and-votes-10k",
+        "mediatype": "movie",
+        "author": "pilgrimhk"
+      },
+      "tags": [
+        "Décadas",
+        "2020s"
+      ]
+    },
+    {
+      "id": "mdblist.55695",
+      "type": "series",
+      "name": "Las mejores Sitcoms Completas de los años 2020s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 1000,
+        "url": "https://mdblist.com/lists/ryankeast/tv-shows-decades-2020s-fexjkmd07m",
+        "mediatype": "show",
+        "author": "ryankeast"
+      },
+      "tags": [
+        "Décadas",
+        "2020s"
+      ]
+    },
+    {
+      "id": "mdblist.25182",
+      "type": "series",
+      "name": "Los ánimes mejor valoradas de los años 2020s según MAL",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 911,
+        "url": "https://mdblist.com/lists/rasenringu/last-4-years-animes",
+        "mediatype": "show",
+        "author": "rasenringu"
+      },
+      "tags": [
+        "Décadas",
+        "2020s"
+      ]
+    },
+    {
+      "id": "mdblist.2483",
+      "type": "movie",
+      "name": "Últimos estrenos de la semana",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 129,
+        "url": "https://mdblist.com/lists/iamscallywag/latest-anime-movies",
+        "mediatype": "movie",
+        "author": "iamscallywag"
+      },
+      "tags": [
+        "Anime",
+        "Descubre"
+      ]
+    },
+    {
+      "id": "mdblist.7766",
+      "type": "series",
+      "name": "Últimos estrenos de la semana",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 500,
+        "url": "https://mdblist.com/lists/danielknell/anime-on-crunchyroll",
+        "mediatype": "show",
+        "author": "danielknell"
+      },
+      "tags": [
+        "Anime",
+        "Descubre"
+      ]
+    },
+    {
+      "id": "mdblist.81403",
+      "type": "series",
+      "name": "Las mejor valoradas",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 250,
+        "url": "https://mdblist.com/lists/nudelsuppe113/anime-top-rated",
+        "mediatype": "show",
+        "author": "nudelsuppe113"
+      },
+      "tags": [
+        "Anime",
+        "Descubre"
+      ]
+    },
+    {
+      "id": "mdblist.88469",
+      "type": "series",
+      "name": "Lo más popular de este mes",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 200,
+        "url": "https://mdblist.com/lists/snoak/trending-anime-shows",
+        "mediatype": "show",
+        "author": "snoak"
+      },
+      "tags": [
+        "Anime",
+        "Descubre"
+      ]
+    },
+    {
+      "id": "mdblist.131283",
+      "type": "movie",
+      "name": "Studio Ghibli",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 81,
+        "url": "https://mdblist.com/lists/21pixels/studio-ghibli",
+        "mediatype": "movie",
+        "author": "21pixels"
+      },
+      "tags": [
+        "Anime",
+        "Studio"
+      ]
+    },
+    {
+      "id": "mdblist.137610",
+      "type": "series",
+      "name": "Studio MAPPA",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 48,
+        "url": "https://mdblist.com/lists/glennveenstra15/mappa",
+        "mediatype": "show",
+        "author": "glennveenstra15"
+      },
+      "tags": [
+        "Anime",
+        "Studio"
+      ]
+    },
+    {
+      "id": "mdblist.killimanjaro_iris.kyotoanimation-works",
+      "type": "all",
+      "name": "Studio Kyoto Animation",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sourceUrl": "https://api.mdblist.com/lists/killimanjaro_iris/kyotoanimation-works/items",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "metadata": {
+        "itemCount": 68,
+        "url": "https://mdblist.com/lists/killimanjaro_iris/kyotoanimation-works",
+        "mediatype": "mixed",
+        "author": "killimanjaro_iris"
+      },
+      "displayType": "all",
+      "tags": [
+        "Anime",
+        "Studio"
+      ]
+    },
+    {
+      "id": "mdblist.ohinin1357.ufotable",
+      "type": "all",
+      "name": "Studio Ufotable",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sourceUrl": "https://api.mdblist.com/lists/ohinin1357/ufotable/items",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "metadata": {
+        "itemCount": 60,
+        "url": "https://mdblist.com/lists/ohinin1357/ufotable",
+        "mediatype": "mixed",
+        "author": "ohinin1357"
+      },
+      "displayType": "all",
+      "tags": [
+        "Anime",
+        "Studio"
+      ]
+    },
+    {
+      "id": "mdblist.ohinin1357.madhosue",
+      "type": "all",
+      "name": "Studio Madhouse",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sourceUrl": "https://api.mdblist.com/lists/ohinin1357/madhosue/items",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "metadata": {
+        "itemCount": 304,
+        "url": "https://mdblist.com/lists/ohinin1357/madhosue",
+        "mediatype": "mixed",
+        "author": "ohinin1357"
+      },
+      "displayType": "all",
+      "tags": [
+        "Anime",
+        "Studio"
+      ]
+    },
+    {
+      "id": "mdblist.ohinin1357.bones",
+      "type": "all",
+      "name": "Studio Bones",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sourceUrl": "https://api.mdblist.com/lists/ohinin1357/bones/items",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "metadata": {
+        "itemCount": 89,
+        "url": "https://mdblist.com/lists/ohinin1357/bones",
+        "mediatype": "mixed",
+        "author": "ohinin1357"
+      },
+      "displayType": "all",
+      "tags": [
+        "Anime",
+        "Studio"
+      ]
+    },
+    {
+      "id": "mdblist.198353",
+      "type": "movie",
+      "name": "Las 25 mejores Isekai hoy",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "movie",
+      "metadata": {
+        "itemCount": 24,
+        "url": "https://mdblist.com/lists/flashfive12/anime-isekai-films",
+        "mediatype": "movie",
+        "author": "flashfive12"
+      },
+      "tags": [
+        "Anime",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "mdblist.66764",
+      "type": "series",
+      "name": "Las 50 mejores Isekai hoy",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 50,
+        "url": "https://mdblist.com/lists/eyvald/isekai-top-50",
+        "mediatype": "show",
+        "author": "eyvald"
+      },
+      "tags": [
+        "Anime",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "mdblist.156854",
+      "type": "series",
+      "name": "Últimos estrenos en Isekai de este año",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 19,
+        "url": "https://mdblist.com/lists/blackmaster7/last-year-isekai",
+        "mediatype": "show",
+        "author": "blackmaster7"
+      },
+      "tags": [
+        "Anime",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "mdblist.139868",
+      "type": "series",
+      "name": "Exclusivos en el género Anime Isekai",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 212,
+        "url": "https://mdblist.com/lists/axee4/anime-isekai",
+        "mediatype": "show",
+        "author": "axee4"
+      },
+      "tags": [
+        "Anime",
+        "Isekai"
+      ]
+    },
+    {
+      "id": "mdblist.200803",
+      "type": "series",
+      "name": "Los mejores ánimes en género deportes",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 233,
+        "url": "https://mdblist.com/lists/swan/sports-anime",
+        "mediatype": "show",
+        "author": "swan"
+      },
+      "tags": [
+        "Anime",
+        "Other Anime"
+      ]
+    },
+    {
+      "id": "mdblist.84354",
+      "type": "series",
+      "name": "Los más clásicos animes",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 444,
+        "url": "https://mdblist.com/lists/hachiso33/classic-anime-shows",
+        "mediatype": "show",
+        "author": "hachiso33"
+      },
+      "tags": [
+        "Anime",
+        "Other Anime"
+      ]
+    },
+    {
+      "id": "mdblist.56371",
+      "type": "series",
+      "name": "Las mejores anime de Misterio & Terror",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 387,
+        "url": "https://mdblist.com/lists/princessy318/top-mysteryhorror-anime",
+        "mediatype": "show",
+        "author": "princessy318"
+      },
+      "tags": [
+        "Anime",
+        "Other Anime"
+      ]
+    },
+    {
+      "id": "mdblist.107754",
+      "type": "series",
+      "name": "Los más populares de los años 90s",
+      "enabled": true,
+      "showInHome": false,
+      "source": "mdblist",
+      "sort": "default",
+      "order": "asc",
+      "cacheTTL": 86400,
+      "genreSelection": "standard",
+      "enableRatingPosters": true,
+      "displayType": "series",
+      "metadata": {
+        "itemCount": 100,
+        "url": "https://mdblist.com/lists/carlocgc/90s-anime",
+        "mediatype": "show",
+        "author": "carlocgc"
+      },
+      "tags": [
+        "Anime",
+        "Other Anime"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "name": "Ahora en Nuvio",
+      "color": "blue"
+    },
+    {
+      "name": "Estrenos",
+      "color": "green"
+    },
+    {
+      "name": "Tendencia",
+      "color": "red"
+    },
+    {
+      "name": "Recomendaciones",
+      "color": "violet"
+    },
+    {
+      "name": "Ranking",
+      "color": "pink"
+    },
+    {
+      "name": "Populares",
+      "color": "amber"
+    },
+    {
+      "name": "Plataforma Streaming",
+      "color": "cyan"
+    },
+    {
+      "name": "Netflix",
+      "color": "red"
+    },
+    {
+      "name": "Prime Video",
+      "color": "blue"
+    },
+    {
+      "name": "HBO Max",
+      "color": "indigo"
+    },
+    {
+      "name": "Apple TV",
+      "color": "slate"
+    },
+    {
+      "name": "Disney Plus",
+      "color": "cyan"
+    },
+    {
+      "name": "Paramount",
+      "color": "blue"
+    },
+    {
+      "name": "Crunchyroll",
+      "color": "orange"
+    },
+    {
+      "name": "Peacock",
+      "color": "emerald"
+    },
+    {
+      "name": "Shudder",
+      "color": "red"
+    },
+    {
+      "name": "Rakuten Viki",
+      "color": "blue"
+    },
+    {
+      "name": "ViX",
+      "color": "orange"
+    },
+    {
+      "name": "Genero",
+      "color": "rose"
+    },
+    {
+      "name": "Acción",
+      "color": "blue"
+    },
+    {
+      "name": "Drama",
+      "color": "pink"
+    },
+    {
+      "name": "Comedia",
+      "color": "amber"
+    },
+    {
+      "name": "Suspenso",
+      "color": "slate"
+    },
+    {
+      "name": "Terror",
+      "color": "red"
+    },
+    {
+      "name": "Fantasía",
+      "color": "violet"
+    },
+    {
+      "name": "Romance",
+      "color": "pink"
+    },
+    {
+      "name": "Animación",
+      "color": "amber"
+    },
+    {
+      "name": "Musica & Biopic",
+      "color": "cyan"
+    },
+    {
+      "name": "Documentales",
+      "color": "emerald"
+    },
+    {
+      "name": "Oeste",
+      "color": "orange"
+    },
+    {
+      "name": "Mafia",
+      "color": "slate"
+    },
+    {
+      "name": "Bollywood",
+      "color": "amber"
+    },
+    {
+      "name": "Países",
+      "color": "green"
+    },
+    {
+      "name": "Argentina",
+      "color": "blue"
+    },
+    {
+      "name": "Mexico",
+      "color": "green"
+    },
+    {
+      "name": "Chile",
+      "color": "rose"
+    },
+    {
+      "name": "Brasil",
+      "color": "emerald"
+    },
+    {
+      "name": "España",
+      "color": "red"
+    },
+    {
+      "name": "Perú",
+      "color": "red"
+    },
+    {
+      "name": "Saga de Películas",
+      "color": "amber"
+    },
+    {
+      "name": "Décadas",
+      "color": "cyan"
+    },
+    {
+      "name": "1960s",
+      "color": "green"
+    },
+    {
+      "name": "1970s",
+      "color": "violet"
+    },
+    {
+      "name": "1980s",
+      "color": "pink"
+    },
+    {
+      "name": "1990s",
+      "color": "red"
+    },
+    {
+      "name": "2000s",
+      "color": "indigo"
+    },
+    {
+      "name": "2010s",
+      "color": "indigo"
+    },
+    {
+      "name": "2020s",
+      "color": "amber"
+    },
+    {
+      "name": "Anime",
+      "color": "blue"
+    },
+    {
+      "name": "Descubre",
+      "color": "green"
+    },
+    {
+      "name": "Studio",
+      "color": "red"
+    },
+    {
+      "name": "Isekai",
+      "color": "violet"
+    },
+    {
+      "name": "Other Anime",
+      "color": "amber"
+    }
+  ]
+}
